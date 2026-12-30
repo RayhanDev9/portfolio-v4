@@ -67,7 +67,7 @@ export function Certificates() {
           <SectionHeader>
             <SectionTitle>Certifications</SectionTitle>
             <SectionSubtitle>
-              Sertifikasi resmi dan penghargaan unggulan yang diperoleh sepanjang pembelajaran dan kontribusi komunitas.
+              Verified certifications and awards earned through technical courses and community contributions.
             </SectionSubtitle>
           </SectionHeader>
         </motion.div>
@@ -78,7 +78,7 @@ export function Certificates() {
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.4, delay: 0.1, ease: easeOut }}
         >
-          <FilterTabsWrapper role="tablist" aria-label="Filter kategori sertifikat">
+          <FilterTabsWrapper role="tablist" aria-label="Filter certificate categories">
             {categories.map((cat) => (
               <FilterTabButton
                 key={cat.value}
@@ -114,9 +114,9 @@ export function Certificates() {
             <AllCertificatesButton
               as={Link}
               to="/certificates"
-              aria-label={`Lihat semua ${certificatesData.length} sertifikat di katalog lengkap`}
+              aria-label={`View all ${certificatesData.length} certificates in full catalogue`}
             >
-              <span>Lihat Semua Sertifikat ({certificatesData.length})</span>
+              <span>View All Certificates ({certificatesData.length})</span>
               <ArrowRight size={16} />
             </AllCertificatesButton>
           </FooterCTAWrapper>

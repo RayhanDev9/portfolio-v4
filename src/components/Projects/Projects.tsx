@@ -59,7 +59,7 @@ export function Projects() {
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.4, delay: 0.1, ease: easeOut }}
         >
-          <FilterTabsWrapper role="tablist" aria-label="Filter kategori proyek">
+          <FilterTabsWrapper role="tablist" aria-label="Filter project categories">
             {CATEGORIES.map((cat) => (
               <FilterTabButton
                 key={cat.value}
@@ -90,9 +90,9 @@ export function Projects() {
             <AllProjectsButton
               as={Link}
               to="/projects"
-              aria-label={`Lihat semua ${projectsData.length} proyek di katalog lengkap`}
+              aria-label={`View all ${projectsData.length} projects in full catalogue`}
             >
-              <span>Lihat Semua Proyek ({projectsData.length})</span>
+              <span>View All Projects ({projectsData.length})</span>
               <ArrowRight size={16} />
             </AllProjectsButton>
           </FooterCTAWrapper>

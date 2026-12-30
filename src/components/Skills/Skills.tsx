@@ -47,7 +47,7 @@ export function Skills() {
           <SectionHeader>
             <SectionTitle>Skills &amp; Journey</SectionTitle>
             <SectionSubtitle>
-              Teknologi yang digunakan sehari-hari dan rekam jejak eksplorasi arsitektur fullstack (frontend, backend, &amp; database).
+              Tools and technologies I use across frontend, backend, and database work.
             </SectionSubtitle>
           </SectionHeader>
         </motion.div>
@@ -58,7 +58,7 @@ export function Skills() {
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.4, delay: 0.1, ease: easeOut }}
         >
-          <TabsWrapper role="tablist" aria-label="Filter kategori skills">
+          <TabsWrapper role="tablist" aria-label="Filter skill categories">
             {SKILL_TABS.map((tab) => (
               <TabButton
                 key={String(tab.value)}

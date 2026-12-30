@@ -26,7 +26,7 @@ export function ContactForm() {
 
   const triggerMailtoFallback = () => {
     const mailSubject = `[Portfolio Inquiry] ${subject} - ${name}`;
-    const mailBody = `Nama: ${name}\nEmail: ${email}\nKebutuhan Layanan: ${subject}\n\nPesan:\n${message}`;
+    const mailBody = `Name: ${name}\nEmail: ${email}\nSubject: ${subject}\n\nMessage:\n${message}`;
 
     const mailtoUrl = `mailto:${profileData.email}?subject=${encodeURIComponent(
       mailSubject,

@@ -14,7 +14,7 @@ export const projectsData: Project[] = [
       platform: "github",
     },
     description:
-      "Sistem manajemen tugas Kanban multi-divisi dengan isolasi data ketat di level API & database, dilengkapi drag-and-drop 3 kolom, penguncian checklist otomatis, kalender tenggat, ruang diskusi internal, serta RBAC 3 peran.",
+      "Multi-division Kanban task management system with strict API and database isolation, 3-column drag-and-drop, automatic checklist locking, deadline calendar, division discussion room, and 3-role RBAC.",
     skills: [
       "Next.js 15",
       "React 19",
@@ -37,7 +37,7 @@ export const projectsData: Project[] = [
     category: "app",
     role: "Fullstack",
     description:
-      "Aplikasi reservasi kabin mewah berbasis Next.js App Router dengan otentikasi NextAuth v5, integrasi database Supabase real-time, kalender ketersediaan interaktif, serta manajemen profil dan daftar reservasi tamu.",
+      "Luxury cabin reservation app built with Next.js App Router, NextAuth v5 authentication, real-time Supabase database integration, interactive availability calendar, and guest reservation management.",
     skills: [
       "Next.js 16",
       "React 19",
@@ -58,7 +58,7 @@ export const projectsData: Project[] = [
     category: "app",
     role: "Fullstack Developer",
     description:
-      "Aplikasi manajemen kas kelas kampus komprehensif dengan sistem multi-semester, kalkulasi saldo kas bersih real-time, audit pengeluaran belanja kelas, riwayat log mutasi, dan impor/ekspor data Excel.",
+      "Class treasury management app with multi-semester tracking, real-time net balance calculation, expense auditing, transaction mutation logs, and Excel import/export.",
     skills: [
       "Vue 3",
       "Tailwind CSS",

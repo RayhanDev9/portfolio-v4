@@ -47,7 +47,7 @@ function RoleRotator({ roles }: RoleRotatorProps) {
   }, [roles]);
 
   return (
-    <RoleSlideViewport aria-label={`Peran: ${roles[roleIndex]}`}>
+    <RoleSlideViewport aria-label={`Role: ${roles[roleIndex]}`}>
       <AnimatePresence mode="wait">
         <RoleSubtitle
           key={roleIndex}
@@ -110,12 +110,12 @@ export function Hero() {
           >
             <ButtonGroup>
               <PrimaryButton href="#projects">
-                <span>Lihat Proyek</span>
+                <span>View Projects</span>
                 <ArrowDown size={16} />
               </PrimaryButton>
 
               <SecondaryButton href="#contact">
-                <span>Hubungi</span>
+                <span>Contact</span>
                 <Mail size={16} />
               </SecondaryButton>
 
@@ -125,10 +125,10 @@ export function Hero() {
                   target="_blank"
                   rel="noopener noreferrer"
                   download="CV_Muhamad_Rayhan_ATS_EN.pdf"
-                  title="Unduh CV Muhamad Rayhan"
+                  title="Download Muhamad Rayhan's CV"
                 >
                   <FileDown size={16} />
-                  <span>Unduh CV</span>
+                  <span>Download CV</span>
                 </CvButton>
               )}
             </ButtonGroup>
@@ -170,7 +170,7 @@ export function Hero() {
                 loading="eager"
               />
               <PolaroidCaption>
-                <img src="/icons/ui/location.svg" alt="Lokasi" />
+                <img src="/icons/ui/location.svg" alt="Location" />
                 <span>{profileData.location}</span>
               </PolaroidCaption>
             </PolaroidCard>

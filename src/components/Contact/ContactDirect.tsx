@@ -56,7 +56,7 @@ export function ContactDirect() {
               <Mail size={20} />
             </ChannelIconBox>
             <ChannelTextGroup>
-              <ChannelLabel>Email Utama</ChannelLabel>
+              <ChannelLabel>Primary Email</ChannelLabel>
               <ChannelValue>{profileData.email}</ChannelValue>
             </ChannelTextGroup>
           </ChannelInfo>

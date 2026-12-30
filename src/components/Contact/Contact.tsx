@@ -25,7 +25,7 @@ export function Contact() {
           <SectionHeader>
             <SectionTitle>Let&apos;s Connect</SectionTitle>
             <SectionSubtitle>
-              Terbuka untuk kolaborasi proyek frontend, peluang remote/freelance, atau diskusi teknis seputar arsitektur web modern.
+              Open for frontend &amp; fullstack project collaborations, remote/freelance roles, or technical discussions on modern web architecture.
             </SectionSubtitle>
           </SectionHeader>
         </motion.div>

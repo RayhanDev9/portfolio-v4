@@ -11,7 +11,7 @@ export const certificatesData: Certificate[] = [
     img: '/images/sertifikat/react.avif',
     alt: 'Certificate The Ultimate React Course 2025 Jonas Schmedtmann',
     skills: ['React', 'Next.js', 'Redux Toolkit', 'Custom Hooks', 'Tailwind CSS', 'Performance'],
-    desc: 'Pelatihan intensif 84 jam mendalami ekosistem React modern: arsitektur komponen, state management lanjutan, Redux Toolkit, Context API, custom hooks, dan implementasi Next.js.',
+    desc: '84-hour intensive training covering modern React architecture, advanced state management, Redux Toolkit, Context API, custom hooks, and Next.js.',
     featured: true,
   },
   {
@@ -23,7 +23,7 @@ export const certificatesData: Certificate[] = [
     img: '/images/sertifikat/javascript-bang-jonas-udamy.avif',
     alt: 'Certificate The Complete JavaScript Course Jonas Schmedtmann',
     skills: ['JavaScript ES6+', 'OOP', 'Asynchronous JS', 'DOM & Events', 'Clean Architecture'],
-    desc: 'Pendidikan komprehensif JavaScript modern: async/await, closures, prototypical inheritance, event loop, dan arsitektur kode berbasis modul.',
+    desc: 'Comprehensive modern JavaScript course covering async/await, closures, prototypical inheritance, event loop, and modular code architecture.',
     featured: true,
   },
   {
@@ -35,7 +35,7 @@ export const certificatesData: Certificate[] = [
     img: '/images/sertifikat/html-css-bang-jonas-udamy.avif',
     alt: 'Certificate Build Responsive Real-World Websites with HTML and CSS',
     skills: ['HTML5 Semantic', 'CSS3 Modern', 'Flexbox & Grid', 'Responsive Design', 'Web Performance'],
-    desc: 'Implementasi standar web modern, tipografi responsif, sistem grid 12-kolom, optimasi aset gambar, dan aksesibilitas ramah pengguna.',
+    desc: 'Modern web standards, responsive typography, 12-column grid systems, image asset optimization, and accessible layouts.',
     featured: true,
   },
   {
@@ -47,7 +47,7 @@ export const certificatesData: Certificate[] = [
     img: '/images/sertifikat/javascript-mas-eko-udamy.avif',
     alt: 'Certificate Pemrograman JavaScript Pemula sampai Mahir Eko Kurniawan Khannedy',
     skills: ['JavaScript Core', 'Standard Library', 'Web API', 'Object & Class', 'ES Modules'],
-    desc: 'Pemahaman mendalam struktur data JavaScript, manipulasi browser DOM, penanganan error terstruktur, dan standar best practice industri.',
+    desc: 'Deep dive into JavaScript data structures, browser DOM manipulation, structured error handling, and industry best practices.',
     featured: true,
   },
 
@@ -61,7 +61,7 @@ export const certificatesData: Certificate[] = [
     img: '/images/sertifikat/vue-pinia.avif',
     alt: 'Certificate Belajar State Management Vue 3 dengan Pinia Codepolitan',
     skills: ['Vue 3', 'Pinia', 'State Management', 'Vue Router', 'Composables'],
-    desc: 'Arsitektur modular store dengan Pinia pada Vue 3, reaktivitas data state, sinkronisasi actions, getters, dan pemisahan logika bisnis melalui Composables.',
+    desc: 'Modular store architecture with Pinia in Vue 3, reactive state, actions, getters, and business logic separation via Composables.',
     featured: true,
   },
   {
@@ -73,7 +73,7 @@ export const certificatesData: Certificate[] = [
     img: '/images/sertifikat/ajax.avif',
     alt: 'Certificate Belajar AJAX Codepolitan',
     skills: ['AJAX', 'Fetch API', 'JSON', 'REST API', 'Async JS'],
-    desc: 'Pengambilan data asynchronous client-side, integrasi RESTful endpoint, penanganan status HTTP, dan parsing data respons JSON.',
+    desc: 'Client-side asynchronous data fetching, RESTful endpoint integration, HTTP status handling, and JSON response parsing.',
   },
   {
     id: 'codepolitan-git',
@@ -84,7 +84,7 @@ export const certificatesData: Certificate[] = [
     img: '/images/sertifikat/git.avif',
     alt: 'Certificate Belajar Git dan GitHub Codepolitan',
     skills: ['Git', 'GitHub', 'Branching', 'Merge & Conflict', 'Collaboration'],
-    desc: 'Manajemen versi kode, branching feature, penyelesaian merge conflict, dan alur kerja kolaborasi berbasis remote repository GitHub.',
+    desc: 'Version control, feature branching, merge conflict resolution, and remote GitHub repository collaboration workflows.',
   },
   {
     id: 'codepolitan-javascript',
@@ -95,7 +95,7 @@ export const certificatesData: Certificate[] = [
     img: '/images/sertifikat/javascript.avif',
     alt: 'Certificate Belajar JavaScript Dasar Codepolitan',
     skills: ['JavaScript', 'Data Types', 'Loops & Conditions', 'Functions', 'DOM Basics'],
-    desc: 'Logika dasar pemrograman, struktur kontrol kondisional, perulangan data, deklarasi fungsi, dan interaktivitas halaman web dasar.',
+    desc: 'Programming fundamentals, conditional control flow, loops, function declarations, and basic web page interactivity.',
   },
   {
     id: 'codepolitan-bootstrap',
@@ -106,7 +106,7 @@ export const certificatesData: Certificate[] = [
     img: '/images/sertifikat/boostrap.avif',
     alt: 'Certificate Belajar CSS Framework Bootstrap Codepolitan',
     skills: ['Bootstrap 4/5', '12-Column Grid', 'Responsive Breakpoints', 'Components'],
-    desc: 'Pembuatan antarmuka responsif berbasis komponen siap pakai, penyesuaian breakpoint mobile-to-desktop, dan sistem utility classes.',
+    desc: 'Responsive component-based interfaces, mobile-to-desktop breakpoint adjustments, and utility class systems.',
   },
   {
     id: 'codepolitan-css',
@@ -117,7 +117,7 @@ export const certificatesData: Certificate[] = [
     img: '/images/sertifikat/css.avif',
     alt: 'Certificate Belajar Dasar CSS Codepolitan',
     skills: ['CSS3', 'Box Model', 'Flexbox', 'Positioning', 'Color & Styling'],
-    desc: 'Dasar styling web, pemahaman box model (margin, padding, border), perataan layout dengan Flexbox, dan hirarki selektor CSS.',
+    desc: 'Web styling fundamentals, box model (margin, padding, border), Flexbox layout alignment, and CSS selector specificity.',
   },
   {
     id: 'codepolitan-html-dasar',
@@ -128,20 +128,20 @@ export const certificatesData: Certificate[] = [
     img: '/images/sertifikat/html-dasar.avif',
     alt: 'Certificate Belajar Dasar HTML Codepolitan',
     skills: ['HTML5', 'Semantic Tags', 'Forms & Inputs', 'Document Structure'],
-    desc: 'Fondasi dokumen web semantik, struktur markup terstandar, pembuatan formulir interaktif, dan hierarki heading yang terstruktur.',
+    desc: 'Semantic web document foundations, standardized markup structure, interactive forms, and structured heading hierarchy.',
   },
 
   // --- Penghargaan & Organisasi / Kompetisi ---
   {
     id: 'penghargaan-isc',
-    title: 'Sertifikat Penghargaan: Informatics Study Club (ISC)',
+    title: 'Certificate of Appreciation: Informatics Study Club (ISC)',
     platform: 'penghargaan',
     platformName: 'Penghargaan',
     issuer: 'Informatics Study Club (Universitas Pamulang)',
     img: '/images/sertifikat/penghargaan-isc.avif',
     alt: 'Sertifikat Penghargaan Informatics Study Club Bidang Web Development',
     skills: ['Web Development', 'Informatics Study Club', 'Dedikasi & Kontribusi', 'Teknologi Informasi'],
-    desc: 'Penghargaan atas dedikasi dan kontribusi aktif sebagai anggota Informatics Study Club (ISC) bidang Web Development pada Program Studi Teknik Informatika Universitas Pamulang.',
+    desc: 'Awarded for active contribution as a Web Development member of the Informatics Study Club (ISC) at Universitas Pamulang.',
     featured: true,
   },
   {
@@ -153,7 +153,7 @@ export const certificatesData: Certificate[] = [
     img: '/images/sertifikat/hackathon.avif',
     alt: 'Sertifikat Partisipasi Hackathon Innovating Beyond The Code HIMTIF',
     skills: ['Hackathon', 'Problem Solving', 'Team Collaboration', 'Web Development'],
-    desc: 'Partisipasi kompetisi Hackathon HIMTIF dalam merancang dan mengembangkan solusi aplikasi web di bawah batas waktu intensif.',
+    desc: 'Participated in the HIMTIF Hackathon, designing and building a web application solution under intensive time constraints.',
     featured: true,
   },
 ];

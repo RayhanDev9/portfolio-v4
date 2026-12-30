@@ -20,6 +20,7 @@ const SKILL_TABS: { value: 'all' | number; label: string }[] = [
   { value: 0, label: 'Languages & Core' },
   { value: 1, label: 'Frameworks & Libraries' },
   { value: 2, label: 'Styling & UI' },
+  { value: 3, label: 'Backend & Database' },
 ];
 
 const easeOut = [0.4, 0, 0.2, 1] as const;

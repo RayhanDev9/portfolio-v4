@@ -21,11 +21,14 @@ export const skillCategories: SkillCategory[] = [
     description: 'Reactive component engines, state containers, and data caching',
     skills: [
       { name: 'React', icon: '/icons/tech/react.svg' },
+      { name: 'Next.js', icon: '/icons/tech/nextjs.svg' },
       { name: 'React Native', icon: '/icons/tech/react-native.svg' },
       { name: 'Vue.js', icon: '/icons/tech/vue.svg' },
+      { name: 'Zustand', icon: '/icons/tech/zustand.svg' },
       { name: 'Redux Toolkit', icon: '/icons/tech/redux.svg' },
       { name: 'Pinia', icon: '/icons/tech/pinia.svg' },
       { name: 'TanStack Query', icon: '/icons/tech/react-query.svg' },
+      { name: 'Zod', icon: '/icons/tech/zod.svg' },
       { name: 'React Router', icon: '/icons/tech/react-router.svg' },
       { name: 'Vue Router', icon: '/icons/tech/vue-router.svg' },
       { name: 'Axios', icon: '/icons/tech/axios.svg' },
@@ -42,6 +45,16 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Bootstrap', icon: '/icons/tech/bootstrap-4.svg' },
       { name: 'Lucide Icons', icon: '/icons/tech/lucide.svg' },
       { name: 'Responsive UI', icon: '/icons/tech/responsive.svg' },
+    ],
+  },
+  {
+    title: 'Backend & Database',
+    description: 'Server-side runtimes, REST API frameworks, and NoSQL databases',
+    skills: [
+      { name: 'Node.js', icon: '/icons/tech/nodejs.svg' },
+      { name: 'Express.js', icon: '/icons/tech/expressjs.svg' },
+      { name: 'Hono', icon: '/icons/tech/hono.svg' },
+      { name: 'MongoDB', icon: '/icons/tech/mongodb.svg' },
     ],
   },
 ];

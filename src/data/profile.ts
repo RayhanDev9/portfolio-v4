@@ -2,15 +2,15 @@ import type { ProfileData } from '../types/portfolio';
 
 export const profileData: ProfileData = {
   name: 'Muhamad Rayhan',
-  role: 'Frontend Web Developer',
+  role: 'Frontend & Fullstack Web Developer',
   roles: [
-    'Frontend Web Developer',
-    'React & TypeScript Specialist',
+    'Frontend & Fullstack Web Developer',
+    'Next.js & React Specialist',
     'Vue.js & State Architect',
-    'Interactive UI Engineer',
+    'Backend API & UI Engineer',
   ],
-  headline: 'Crafting responsive, performant web applications with React, Vue, and TypeScript.',
-  bio: 'Frontend developer specializing in modern component architectures, global state management, and responsive interfaces. Building real-world web applications with clean TypeScript code, TanStack Query, Pinia, and Tailwind CSS.',
+  headline: 'Crafting responsive, performant web applications with Next.js, React, Vue, TypeScript, and modern backend APIs.',
+  bio: 'Web developer specializing in modern component architectures, global state management, and fullstack web applications. Building real-world products with Next.js, React, Vue, TypeScript, Zustand, TanStack Query, Node.js, Hono, Express.js, and databases (MongoDB, Supabase).',
   availability: 'Available for Remote • Freelance • Hybrid',
   location: 'Banten, Indonesia (GMT+7)',
   email: 'm.rayhanoi26@gmail.com',

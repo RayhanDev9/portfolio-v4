@@ -219,7 +219,6 @@ export const projectsData: Project[] = [
     githubUrl: "https://github.com/RayhanDev9/fast-pizza",
     img: "/images/projects/fast-pizza.avif",
     alt: "Fast React Pizza ordering application",
-    featured: true,
   },
 
   {

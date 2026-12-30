@@ -47,7 +47,7 @@ export function Skills() {
           <SectionHeader>
             <SectionTitle>Skills &amp; Journey</SectionTitle>
             <SectionSubtitle>
-              Teknologi yang digunakan sehari-hari dan rekam jejak eksplorasi arsitektur frontend.
+              Teknologi yang digunakan sehari-hari dan rekam jejak eksplorasi arsitektur fullstack (frontend, backend, &amp; database).
             </SectionSubtitle>
           </SectionHeader>
         </motion.div>

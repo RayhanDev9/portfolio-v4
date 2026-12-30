@@ -17,9 +17,9 @@ export const journeyMilestones: JourneyMilestone[] = [
   },
   {
     year: '2026',
-    title: 'Production Component Frameworks & State Management',
-    headline: 'Enterprise SPA Ecosystems',
-    description: 'Engineering production-ready Single Page Applications using React and Vue ecosystems with TypeScript. Implementing scalable state management (Redux Toolkit, Pinia), server caching (TanStack Query), and fluid interactions (Framer Motion).',
-    technologies: ['React 18/19', 'Vue 3', 'TypeScript', 'Pinia', 'Redux Toolkit', 'TanStack Query', 'Framer Motion'],
+    title: 'Fullstack Web & Production Ecosystems',
+    headline: 'Next.js, State Management & Backend APIs',
+    description: 'Engineering fullstack web applications using Next.js App Router, React 19, Vue 3, and TypeScript. Implementing scalable state management (Zustand, Redux Toolkit, Pinia), schema validation (Zod), server caching (TanStack Query), and backend APIs with Node.js, Hono, Express.js, Drizzle ORM, MongoDB, and Supabase.',
+    technologies: ['Next.js', 'React 19', 'Vue 3', 'TypeScript', 'Zustand', 'Zod', 'Hono', 'Express.js', 'MongoDB', 'Supabase'],
   },
 ];

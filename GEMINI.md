@@ -1,6 +1,9 @@
 # Portfolio Guidelines: Impeccable Taste, Humanizer & Anti-AI Slop
 
 ## 1. Writing & Voice (Anti-Slop & Humanizer)
+- **English Only (Locked):**
+  - WAJIB selalu menggunakan **Bahasa Inggris** untuk seluruh teks website: UI copy, tombol/CTA, placeholder, pesan validasi, `aria-label`, `title`, `alt`, data (`src/data/*`), metadata SEO (`index.html` dengan `lang="en"` & `og:locale="en_US"`), `README.md`, dan komentar kode.
+  - Pengecualian hanya untuk nama diri/brand asli (misalnya *Uang Kas Kampus (KasKita)*, *Mading Kampus*, *Siap Kerja*, *Universitas Pamulang*), URL eksternal, nama file aset, dan identifier internal TypeScript.
 - **Zero AI Cliches:** DILARANG menggunakan kata dan frasa klise AI seperti:
   - *delve, tapestry, testament, beacon, embark, revolutionize, seamless, cutting-edge, paramount, game-changer, bespoke, unleash, elevate, crucial role, navigate the complexities, in today's fast-paced world, look no further, a journey through, at the forefront.*
 - **No Fluff & Generic Openers:**

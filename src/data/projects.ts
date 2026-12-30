@@ -114,7 +114,7 @@ export const projectsData: Project[] = [
       platform: "instagram",
     },
     description:
-      "Production portfolio website built for a Graphic & Motion Designer, featuring customized typography, responsive media layout, and dark aesthetic theme.",
+      "Production portfolio website built for a Graphic & Motion Designer with custom typography, responsive media layout, and a dark theme.",
     skills: [
       "React 19",
       "TypeScript",
@@ -133,7 +133,7 @@ export const projectsData: Project[] = [
     title: "Store Radeva",
     category: "landing",
     role: "Front-End",
-    collab: "Toko Shopee: Radeva",
+    collab: "Shopee Store: Radeva",
     collaborator: {
       name: "Store Radeva",
       role: "E-Commerce Store",

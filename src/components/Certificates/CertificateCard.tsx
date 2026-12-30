@@ -42,7 +42,7 @@ export function CertificateCard({
       <CardContainer>
         <ThumbnailWrapper
           onClick={() => onViewCertificate(certificate)}
-          title={`Lihat sertifikat ${certificate.title}`}
+          title={`View certificate: ${certificate.title}`}
           role="button"
           tabIndex={0}
           onKeyDown={(e) => {
@@ -78,10 +78,10 @@ export function CertificateCard({
           <ZoomButton
             type="button"
             onClick={() => onViewCertificate(certificate)}
-            aria-label={`Perbesar tampilan sertifikat ${certificate.title}`}
+            aria-label={`Open full preview of ${certificate.title}`}
           >
             <ZoomIn size={15} />
-            <span>Lihat Sertifikat</span>
+            <span>View Certificate</span>
           </ZoomButton>
         </CardBody>
       </CardContainer>

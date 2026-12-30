@@ -103,13 +103,13 @@ export default function ProjectDetailPage() {
         <Navbar />
         <MainContent>
           <ContentContainer style={{ textAlign: 'center', paddingTop: '60px' }}>
-            <ProjectTitle>Proyek Tidak Ditemukan</ProjectTitle>
+            <ProjectTitle>Project Not Found</ProjectTitle>
             <p style={{ color: '#9DA9C1', margin: '16px 0 24px' }}>
-              Proyek dengan ID &ldquo;{id}&rdquo; tidak ada dalam data.
+              No project with ID &ldquo;{id}&rdquo; exists.
             </p>
             <BackLink to="/projects">
               <ArrowLeft size={16} />
-              <span>Kembali ke Katalog Proyek</span>
+              <span>Back to Projects</span>
             </BackLink>
           </ContentContainer>
         </MainContent>
@@ -157,7 +157,7 @@ export default function ProjectDetailPage() {
           <NavRow>
             <BackLink to="/projects">
               <ArrowLeft size={16} />
-              <span>Kembali ke Katalog Proyek</span>
+              <span>Back to Projects</span>
             </BackLink>
 
             <MetaPills>
@@ -167,7 +167,7 @@ export default function ProjectDetailPage() {
                   href={collabInfo.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  title={`Buka tautan ${collabInfo.label}`}
+                  title={`Open link for ${collabInfo.label}`}
                 >
                   {renderPlatformIcon(collabInfo.platform, 13)}
                   <span>{project.collab || collabInfo.label}</span>
@@ -197,7 +197,7 @@ export default function ProjectDetailPage() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <span>Buka Live Demo</span>
+                  <span>Open Live Demo</span>
                   <ExternalLink size={16} />
                 </PrimaryDemoLink>
 
@@ -208,7 +208,7 @@ export default function ProjectDetailPage() {
                     rel="noopener noreferrer"
                   >
                     <Code2 size={16} />
-                    <span>{project.githubBackendUrl ? 'Frontend Repo' : 'Lihat Source Code'}</span>
+                    <span>{project.githubBackendUrl ? 'Frontend Repo' : 'View Source Code'}</span>
                   </SecondaryCodeLink>
                 )}
 
@@ -228,7 +228,7 @@ export default function ProjectDetailPage() {
                     href={collabInfo.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    title={`Kunjungi profil / link ${collabInfo.label}`}
+                    title={`Visit profile or link for ${collabInfo.label}`}
                   >
                     {renderPlatformIcon(collabInfo.platform, 15)}
                     <span>{collabInfo.label}</span>
@@ -266,18 +266,18 @@ export default function ProjectDetailPage() {
                   <DeepDiveCard>
                     <DeepDiveCardHeader>
                       <AlertCircle size={15} />
-                      <span>Tantangan &amp; Masalah</span>
+                      <span>Problem &amp; Constraints</span>
                     </DeepDiveCardHeader>
-                    <DeepDiveCardTitle>Kebutuhan Sistem &amp; Kendala Awal</DeepDiveCardTitle>
+                    <DeepDiveCardTitle>What Needed Solving</DeepDiveCardTitle>
                     <DeepDiveCardText>{caseStudy.problem}</DeepDiveCardText>
                   </DeepDiveCard>
 
                   <DeepDiveCard>
                     <DeepDiveCardHeader>
                       <CheckCircle2 size={15} />
-                      <span>Solusi &amp; Implementasi</span>
+                      <span>Solution &amp; Implementation</span>
                     </DeepDiveCardHeader>
-                    <DeepDiveCardTitle>Pendekatan Teknis &amp; Rekayasa</DeepDiveCardTitle>
+                    <DeepDiveCardTitle>Technical Approach</DeepDiveCardTitle>
                     <DeepDiveCardText>{caseStudy.solution}</DeepDiveCardText>
                   </DeepDiveCard>
                 </TwoColGrid>
@@ -286,9 +286,9 @@ export default function ProjectDetailPage() {
                   <DeepDiveCard>
                     <DeepDiveCardHeader>
                       <Layers size={15} />
-                      <span>Keputusan Arsitektur &amp; Teknologi</span>
+                      <span>Architecture &amp; Stack</span>
                     </DeepDiveCardHeader>
-                    <DeepDiveCardTitle>Alasan Pemilihan Stack &amp; Pola Desain</DeepDiveCardTitle>
+                    <DeepDiveCardTitle>Key Technical Decisions</DeepDiveCardTitle>
                     <ArchitectureList>
                       {caseStudy.architecture.map((item, idx) => (
                         <ArchitectureItem key={idx}>
@@ -304,7 +304,7 @@ export default function ProjectDetailPage() {
                   <DeepDiveCard>
                     <DeepDiveCardHeader>
                       <Code2 size={15} />
-                      <span>Cuplikan Arsitektur Kode</span>
+                      <span>Code Snippet</span>
                     </DeepDiveCardHeader>
                     <DeepDiveCardTitle>{caseStudy.codeSnippet.title}</DeepDiveCardTitle>
 
@@ -318,17 +318,17 @@ export default function ProjectDetailPage() {
                         <CodeCopyBtn
                           type="button"
                           onClick={() => handleCopyCode(caseStudy.codeSnippet!.code)}
-                          aria-label="Salin potongan kode"
+                          aria-label="Copy code snippet"
                         >
                           {copiedCode ? (
                             <>
                               <Check size={13} />
-                              <span>Tersalin!</span>
+                              <span>Copied</span>
                             </>
                           ) : (
                             <>
                               <Copy size={13} />
-                              <span>Salin Kode</span>
+                              <span>Copy Code</span>
                             </>
                           )}
                         </CodeCopyBtn>
@@ -339,7 +339,7 @@ export default function ProjectDetailPage() {
                       </CodePre>
 
                       <CodeExplanationText>
-                        <strong>Catatan Rekayasa:</strong> {caseStudy.codeSnippet.explanation}
+                        <strong>Engineering Note:</strong> {caseStudy.codeSnippet.explanation}
                       </CodeExplanationText>
                     </CodeSnippetCard>
                   </DeepDiveCard>
@@ -349,9 +349,9 @@ export default function ProjectDetailPage() {
                   <DeepDiveCard>
                     <DeepDiveCardHeader>
                       <Sparkles size={15} />
-                      <span>Fitur Kunci &amp; Spesifikasi Teknis</span>
+                      <span>Key Features</span>
                     </DeepDiveCardHeader>
-                    <DeepDiveCardTitle>Kapabilitas Utama Sistem</DeepDiveCardTitle>
+                    <DeepDiveCardTitle>Core Capabilities</DeepDiveCardTitle>
                     <FeaturesList>
                       {caseStudy.keyFeatures.map((feat, idx) => (
                         <FeatureItem key={idx}>
@@ -367,9 +367,9 @@ export default function ProjectDetailPage() {
                   <DeepDiveCard>
                     <DeepDiveCardHeader>
                       <Cpu size={15} />
-                      <span>Hasil Teknis &amp; Evaluasi</span>
+                      <span>Results &amp; Takeaways</span>
                     </DeepDiveCardHeader>
-                    <DeepDiveCardTitle>Dampak &amp; Refleksi Rekayasa</DeepDiveCardTitle>
+                    <DeepDiveCardTitle>Measured Outcomes</DeepDiveCardTitle>
                     <DeepDiveCardText>{caseStudy.metricsOrLearnings}</DeepDiveCardText>
                   </DeepDiveCard>
                 )}
@@ -381,14 +381,14 @@ export default function ProjectDetailPage() {
             <ProjectNavCard to={`/projects/${prevProject.id}`}>
               <NavDirectionLabel>
                 <ArrowLeft size={14} />
-                <span>Proyek Sebelumnya</span>
+                <span>Previous Project</span>
               </NavDirectionLabel>
               <NavProjectTitle>{prevProject.title}</NavProjectTitle>
             </ProjectNavCard>
 
             <ProjectNavCard to={`/projects/${nextProject.id}`} $alignRight>
               <NavDirectionLabel>
-                <span>Proyek Selanjutnya</span>
+                <span>Next Project</span>
                 <ArrowRight size={14} />
               </NavDirectionLabel>
               <NavProjectTitle>{nextProject.title}</NavProjectTitle>

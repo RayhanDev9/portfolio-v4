@@ -19,7 +19,7 @@ import {
 export function ContactForm() {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
-  const [subject, setSubject] = useState('Frontend Web Application (React / Vue / TypeScript)');
+  const [subject, setSubject] = useState('Web Application (Next.js / React / Vue / Backend API)');
   const [message, setMessage] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submittedStatus, setSubmittedStatus] = useState<'idle' | 'direct' | 'fallback'>('idle');
@@ -84,9 +84,9 @@ export function ContactForm() {
   return (
     <FormContainer onSubmit={handleSubmit}>
       <FormTitleGroup>
-        <FormTitle>Kirim Pesan Langsung</FormTitle>
+        <FormTitle>Send a Direct Message</FormTitle>
         <FormSubtitle>
-          Isi formulir di bawah ini untuk memulai obrolan proyek atau pertanyaan teknis.
+          Use the form below to discuss a project, role, or technical question.
         </FormSubtitle>
       </FormTitleGroup>
 
@@ -94,7 +94,7 @@ export function ContactForm() {
         <SuccessAlert role="status">
           <CheckCircle2 size={18} />
           <span>
-            Pesan Anda telah berhasil terkirim langsung! Saya akan membalas segera ke email Anda ({email || 'kontak'}).
+            Message sent. I will reply to your email address shortly.
           </span>
         </SuccessAlert>
       )}
@@ -103,17 +103,17 @@ export function ContactForm() {
         <SuccessAlert role="status">
           <CheckCircle2 size={18} />
           <span>
-            Pesan Anda telah disiapkan melalui aplikasi email. Terima kasih telah menghubungi!
+            Your email app opened with the message ready to send. Thanks for reaching out.
           </span>
         </SuccessAlert>
       )}
 
       <FormGroup>
-        <FormLabel htmlFor="contact-name">Nama Lengkap</FormLabel>
+        <FormLabel htmlFor="contact-name">Full Name</FormLabel>
         <FormInput
           id="contact-name"
           type="text"
-          placeholder="Nama Anda atau Perusahaan"
+          placeholder="Your name or company"
           value={name}
           onChange={(e) => setName(e.target.value)}
           required
@@ -122,11 +122,11 @@ export function ContactForm() {
       </FormGroup>
 
       <FormGroup>
-        <FormLabel htmlFor="contact-email">Alamat Email</FormLabel>
+        <FormLabel htmlFor="contact-email">Email Address</FormLabel>
         <FormInput
           id="contact-email"
           type="email"
-          placeholder="nama@perusahaan.com"
+          placeholder="name@company.com"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           required
@@ -135,34 +135,34 @@ export function ContactForm() {
       </FormGroup>
 
       <FormGroup>
-        <FormLabel htmlFor="contact-subject">Kebutuhan / Layanan</FormLabel>
+        <FormLabel htmlFor="contact-subject">Inquiry Type</FormLabel>
         <FormSelect
           id="contact-subject"
           value={subject}
           onChange={(e) => setSubject(e.target.value)}
           disabled={isSubmitting}
         >
-          <option value="Frontend Web Application (React / Vue / TypeScript)">
-            Frontend Web Application (React / Vue / TypeScript)
+          <option value="Web Application (Next.js / React / Vue / Backend API)">
+            Web Application (Next.js / React / Vue / Backend API)
           </option>
           <option value="Landing Page & Design Implementation">
             Landing Page &amp; Design Implementation
           </option>
           <option value="Full-time / Contract / Freelance Opportunity">
-            Peluang Kerja (Full-time / Contract / Freelance)
+            Job Opportunity (Full-time / Contract / Freelance)
           </option>
           <option value="General Technical Inquiry">
-            Pertanyaan Teknis &amp; Konsultasi Lainnya
+            Technical Question &amp; Other Inquiry
           </option>
         </FormSelect>
       </FormGroup>
 
       <FormGroup>
-        <FormLabel htmlFor="contact-message">Pesan / Detail Kebutuhan</FormLabel>
+        <FormLabel htmlFor="contact-message">Message / Project Details</FormLabel>
         <FormTextarea
           id="contact-message"
           rows={5}
-          placeholder="Ceritakan gambaran singkat proyek, ruang lingkup teknis, atau penawaran kerja sama..."
+          placeholder="Share a short summary of the project, scope, timeline, or role..."
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           required
@@ -176,11 +176,11 @@ export function ContactForm() {
             <SpinnerIcon>
               <Loader2 size={16} />
             </SpinnerIcon>
-            <span>Mengirim Pesan...</span>
+            <span>Sending Message...</span>
           </>
         ) : (
           <>
-            <span>Kirim Pesan</span>
+            <span>Send Message</span>
             <Send size={15} />
           </>
         )}

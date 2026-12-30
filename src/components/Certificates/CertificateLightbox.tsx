@@ -1,3 +1,4 @@
+
 import { useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react';
@@ -96,7 +97,7 @@ export function CertificateLightbox({
               e.stopPropagation();
               onClose();
             }}
-            aria-label="Tutup pratinjau sertifikat"
+            aria-label="Close certificate preview"
           >
             <X size={20} />
           </LightboxCloseButton>
@@ -110,8 +111,8 @@ export function CertificateLightbox({
                   e.stopPropagation();
                   handlePrev();
                 }}
-                aria-label="Sertifikat sebelumnya (Panah Kiri)"
-                title="Sebelumnya (←)"
+                aria-label="Previous certificate (Left Arrow)"
+                title="Previous (←)"
               >
                 <ChevronLeft size={24} />
               </LightboxNavButton>
@@ -123,8 +124,8 @@ export function CertificateLightbox({
                   e.stopPropagation();
                   handleNext();
                 }}
-                aria-label="Sertifikat selanjutnya (Panah Kanan)"
-                title="Selanjutnya (→)"
+                aria-label="Next certificate (Right Arrow)"
+                title="Next (→)"
               >
                 <ChevronRight size={24} />
               </LightboxNavButton>

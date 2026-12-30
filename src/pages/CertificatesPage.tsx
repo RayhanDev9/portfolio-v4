@@ -301,7 +301,7 @@ export default function CertificatesPage() {
           >
             <BackLink to="/">
               <ArrowLeft size={16} />
-              <span>Kembali ke Beranda</span>
+              <span>Back to Home</span>
             </BackLink>
           </motion.div>
 
@@ -313,7 +313,7 @@ export default function CertificatesPage() {
             <HeaderSection>
               <PageTitle>All Certificates</PageTitle>
               <PageSubtitle>
-                Seluruh kredensial sertifikasi, pelatihan intensif, dan penghargaan resmi yang diperoleh.
+                Verified course certificates, hackathon participation, and organization awards.
               </PageSubtitle>
             </HeaderSection>
           </motion.div>
@@ -329,16 +329,16 @@ export default function CertificatesPage() {
               </SearchIconBox>
               <SearchInput
                 type="text"
-                placeholder="Cari sertifikat atau skill (JavaScript, Git, AJAX...)..."
+                placeholder="Search certificates or skills (React, JavaScript, Git...)"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                aria-label="Cari sertifikat"
+                aria-label="Search certificates"
               />
               {searchQuery && (
                 <ClearButton
                   type="button"
                   onClick={() => setSearchQuery('')}
-                  aria-label="Hapus pencarian"
+                  aria-label="Clear search"
                 >
                   <X size={15} />
                 </ClearButton>
@@ -346,7 +346,7 @@ export default function CertificatesPage() {
             </SearchWrapper>
 
             <ControlsRow>
-              <FilterTabsWrapper role="tablist" aria-label="Filter kategori sertifikat">
+              <FilterTabsWrapper role="tablist" aria-label="Filter certificate categories">
                 {categories.map((cat) => (
                   <FilterTabButton
                     key={cat.value}
@@ -361,7 +361,7 @@ export default function CertificatesPage() {
               </FilterTabsWrapper>
 
               <ResultCount>
-                Menampilkan {displayedCertificates.length} dari {certificatesData.length} sertifikat
+                Showing {displayedCertificates.length} of {certificatesData.length} certificates
               </ResultCount>
             </ControlsRow>
           </motion.div>
@@ -379,10 +379,10 @@ export default function CertificatesPage() {
             </CatalogGrid>
           ) : (
             <EmptyState>
-              <EmptyTitle>Tidak ada sertifikat yang cocok</EmptyTitle>
+              <EmptyTitle>No matching certificates</EmptyTitle>
               <EmptySubtitle>
-                Tidak ditemukan sertifikat yang cocok dengan kata kunci &ldquo;{searchQuery}&rdquo;
-                {activeCategory !== 'all' ? ` pada kategori ${activeCategory}` : ''}.
+                No certificates match &ldquo;{searchQuery}&rdquo;
+                {activeCategory !== 'all' ? ` in the ${activeCategory} category` : ''}.
               </EmptySubtitle>
               <ResetFilterBtn
                 type="button"
@@ -391,7 +391,7 @@ export default function CertificatesPage() {
                   setActiveCategory('all');
                 }}
               >
-                Reset Filter &amp; Pencarian
+                Reset Filter &amp; Search
               </ResetFilterBtn>
             </EmptyState>
           )}

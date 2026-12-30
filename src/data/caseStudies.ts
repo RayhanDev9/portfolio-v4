@@ -233,7 +233,7 @@ export const useCartStore = defineStore('cart', () => {
   return { items, totalCount, totalPrice, addItem, updateQuantity };
 });`,
       explanation:
-        'Uses Vue 3 Composition API inside Pinia for clean reactivity, full type safety without legacy Vuex mutations, and clear separation between cart state and UI.',
+        'Uses Vue 3 Composition API inside Pinia for direct reactivity, full type safety without legacy Vuex mutations, and clear separation between cart state and UI.',
     },
   },
 
@@ -275,7 +275,7 @@ export const useCartStore = defineStore('cart', () => {
     projectId: 'danu-satya',
     tagline: 'Production portfolio website for a Graphic & Motion Designer.',
     problem:
-      'The designer needed a dark-themed showcase platform that loads high-resolution graphic media without delaying initial rendering (LCP) and maintains sharp typography.',
+      'The designer needed a dark-themed portfolio that loads large graphic media without delaying initial rendering (LCP) and keeps typography sharp.',
     solution:
       'Built the portfolio with React 19, TypeScript, and Tailwind CSS v4. Optimized media assets to AVIF/WebP formats and configured a custom production domain.',
     architecture: [
@@ -287,7 +287,7 @@ export const useCartStore = defineStore('cart', () => {
       {
         title: 'Tailwind CSS v4 Layout Engine',
         reason:
-          'Uses modern CSS variables to build a dark theme palette with WCAG-compliant contrast.',
+          'Uses CSS variables to build a dark palette with WCAG-compliant contrast.',
       },
       {
         title: 'Custom Domain & Production DNS',
@@ -298,7 +298,7 @@ export const useCartStore = defineStore('cart', () => {
     keyFeatures: [
       'Responsive design gallery with an adaptive grid.',
       'High-resolution media previews with optimized image loading.',
-      'Clean typography and clear visual hierarchy.',
+      'Consistent typography and clear visual hierarchy.',
       'Integrated direct contact links and social channels.',
     ],
     metricsOrLearnings:
@@ -422,7 +422,7 @@ export const useCartStore = defineStore('cart', () => {
       'Shopping cart preview with dynamic total calculation.',
     ],
     metricsOrLearnings:
-      'Working directly with browser internals (DOM lifecycle and event bubbling) built a solid foundation before moving to React and Vue.',
+      'Working directly with browser internals (DOM lifecycle and event bubbling) gave practical grounding before moving to React and Vue.',
   },
 
   'company-profile-isc': {
@@ -431,7 +431,7 @@ export const useCartStore = defineStore('cart', () => {
     problem:
       'The student organization needed an online presence to introduce its tech divisions, event documentation, and workshop schedules to prospective members.',
     solution:
-      'Designed an organization profile interface with clean CSS transitions and clear anchor-point navigation.',
+      'Designed an organization profile interface with fast CSS transitions and clear anchor navigation.',
     architecture: [
       {
         title: 'Modular CSS & Transitions',
@@ -439,13 +439,13 @@ export const useCartStore = defineStore('cart', () => {
           'Applies snappy hover transitions to division cards and workshop speaker profiles.',
       },
       {
-        title: 'Clean Architecture Pattern',
+        title: 'Separated File Architecture',
         reason:
           'Separates HTML content structure, external stylesheets, and JavaScript interactivity.',
       },
     ],
     keyFeatures: [
-      'Tech division showcase (Web Dev, Networking, Mobile Dev).',
+      'Tech division overview (Web Dev, Networking, Mobile Dev).',
       'Workshop schedule and community activity timeline.',
       'New member registration form and social contact links.',
     ],
@@ -479,21 +479,21 @@ export const useCartStore = defineStore('cart', () => {
       'New Game button that resets all state to initial values.',
     ],
     metricsOrLearnings:
-      'Deepened understanding of state immutability and conditional execution flow in JavaScript.',
+      'Strengthened understanding of state immutability and conditional execution flow in JavaScript.',
   },
 
   'first-portfolio': {
     projectId: 'first-portfolio',
     tagline: 'First personal portfolio milestone built with pure web standards.',
     problem:
-      'An initial step to consolidate early web development practice, understand deployment workflows, and structure a clean interface.',
+      'An initial project to practice basic web development, learn deployment workflows, and structure a readable layout.',
     solution:
       'Built a static website using pure HTML5 and CSS3 with Flexbox layouts, link navigation, and a first deployment on Vercel.',
     architecture: [
       {
         title: 'Vanilla Web Standards',
         reason:
-          'A framework-free foundation to master the box model, positioning, and pure HTML document flow.',
+          'Framework-free practice focused on the box model, positioning, and HTML document flow.',
       },
       {
         title: 'Cloud Deployment Workflow',

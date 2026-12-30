@@ -35,10 +35,10 @@ export function getCollaboratorInfo(collaborator: Collaborator): CollaboratorInf
     label = `TikTok: ${collaborator.name}`;
     badgeLabel = `TikTok: ${collaborator.name}`;
   } else if (platform === 'shopee') {
-    label = `Toko Shopee: ${collaborator.name}`;
+    label = `Shopee Store: ${collaborator.name}`;
     badgeLabel = `Shopee: ${collaborator.name}`;
   } else {
-    label = `Klien: ${collaborator.name}`;
+    label = `Client: ${collaborator.name}`;
     badgeLabel = `${collaborator.name}`;
   }
 

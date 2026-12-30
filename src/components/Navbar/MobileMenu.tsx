@@ -185,7 +185,7 @@ export function MobileMenu({
                 }}
               >
                 <Search size={16} />
-                <span>Menu Cepat (Command Palette ⌘K)</span>
+                <span>Quick Menu (Command Palette ⌘K)</span>
               </MobilePaletteButton>
             )}
 
@@ -198,7 +198,7 @@ export function MobileMenu({
                 onClick={onClose}
               >
                 <FileDown size={16} />
-                <span>Unduh CV / Resume</span>
+                <span>Download CV / Resume</span>
               </MobileCvButton>
             )}
             <AvailabilityBadge />

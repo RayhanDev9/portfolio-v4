@@ -291,7 +291,7 @@ export default function ProjectsPage() {
           >
             <BackLink to="/">
               <ArrowLeft size={16} />
-              <span>Kembali ke Beranda</span>
+              <span>Back to Home</span>
             </BackLink>
           </motion.div>
 
@@ -303,7 +303,7 @@ export default function ProjectsPage() {
             <HeaderSection>
               <PageTitle>All Projects</PageTitle>
               <PageSubtitle>
-                Seluruh katalog proyek aplikasi web, landing page, dan eksperimen interaktif yang pernah dibangun.
+                Full catalogue of web applications, landing pages, and interactive browser projects.
               </PageSubtitle>
             </HeaderSection>
           </motion.div>
@@ -319,16 +319,16 @@ export default function ProjectsPage() {
               </SearchIconBox>
               <SearchInput
                 type="text"
-                placeholder="Cari proyek atau teknologi (React, Vue, TS...)..."
+                placeholder="Search projects or technologies (React, Next.js, Vue, TS...)"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                aria-label="Cari proyek"
+                aria-label="Search projects"
               />
               {searchQuery && (
                 <ClearButton
                   type="button"
                   onClick={() => setSearchQuery('')}
-                  aria-label="Hapus pencarian"
+                  aria-label="Clear search"
                 >
                   <X size={15} />
                 </ClearButton>
@@ -336,7 +336,7 @@ export default function ProjectsPage() {
             </SearchWrapper>
 
             <ControlsRow>
-              <FilterTabsWrapper role="tablist" aria-label="Filter kategori proyek">
+              <FilterTabsWrapper role="tablist" aria-label="Filter project categories">
                 {categories.map((cat) => (
                   <FilterTabButton
                     key={cat.value}
@@ -351,7 +351,7 @@ export default function ProjectsPage() {
               </FilterTabsWrapper>
 
               <ResultCount>
-                Menampilkan {displayedProjects.length} dari {projectsData.length} proyek
+                Showing {displayedProjects.length} of {projectsData.length} projects
               </ResultCount>
             </ControlsRow>
           </motion.div>
@@ -364,10 +364,10 @@ export default function ProjectsPage() {
             </CatalogGrid>
           ) : (
             <EmptyState>
-              <EmptyTitle>Tidak ada proyek yang cocok</EmptyTitle>
+              <EmptyTitle>No matching projects</EmptyTitle>
               <EmptySubtitle>
-                Tidak ditemukan proyek yang cocok dengan kata kunci &ldquo;{searchQuery}&rdquo;
-                {activeCategory !== 'all' ? ` pada kategori ${activeCategory}` : ''}.
+                No projects match &ldquo;{searchQuery}&rdquo;
+                {activeCategory !== 'all' ? ` in the ${activeCategory} category` : ''}.
               </EmptySubtitle>
               <ResetFilterBtn
                 type="button"
@@ -376,7 +376,7 @@ export default function ProjectsPage() {
                   setActiveCategory('all');
                 }}
               >
-                Reset Filter &amp; Pencarian
+                Reset Filter &amp; Search
               </ResetFilterBtn>
             </EmptyState>
           )}

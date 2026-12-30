@@ -31,7 +31,7 @@ export function JourneyTimeline() {
         <JourneyHeader>
           <JourneyTitle>Career Journey</JourneyTitle>
           <JourneySubtitle>
-            Perjalanan rekam jejak teknis dari fundamental web standards hingga arsitektur SPA skala produksi.
+            Progression from HTML, CSS, and JavaScript fundamentals to fullstack applications with Next.js, Node.js, and SQL/NoSQL databases.
           </JourneySubtitle>
         </JourneyHeader>
       </motion.div>

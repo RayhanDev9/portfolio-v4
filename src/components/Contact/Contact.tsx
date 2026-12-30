@@ -25,7 +25,7 @@ export function Contact() {
           <SectionHeader>
             <SectionTitle>Let&apos;s Connect</SectionTitle>
             <SectionSubtitle>
-              Open for frontend &amp; fullstack project collaborations, remote/freelance roles, or technical discussions on modern web architecture.
+              Open for frontend and fullstack work, remote or freelance contracts, and technical questions about web architecture.
             </SectionSubtitle>
           </SectionHeader>
         </motion.div>

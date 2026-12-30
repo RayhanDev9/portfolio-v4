@@ -91,7 +91,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
                 href={project.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`Buka demo live ${project.title}`}
+                aria-label={`Open live demo for ${project.title}`}
               >
                 <span>Live Demo</span>
                 <ExternalLink size={14} />
@@ -102,7 +102,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
                   href={project.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`Buka repositori GitHub frontend ${project.title}`}
+                  aria-label={`Open ${project.githubBackendUrl ? 'frontend ' : ''}GitHub repository for ${project.title}`}
                   title={project.githubBackendUrl ? 'Frontend Repository' : 'Source Code'}
                 >
                   <Code2 size={14} />
@@ -115,7 +115,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
                   href={project.githubBackendUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`Buka repositori GitHub backend ${project.title}`}
+                  aria-label={`Open backend GitHub repository for ${project.title}`}
                   title="Backend Repository"
                 >
                   <Code2 size={14} />
@@ -127,7 +127,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
             <DetailLink
               as={Link}
               to={`/projects/${project.id}`}
-              aria-label={`Lihat studi kasus ${project.title}`}
+              aria-label={`View case study for ${project.title}`}
             >
               <span>Detail</span>
               <ArrowRight size={14} />

@@ -137,7 +137,7 @@ export function Navbar() {
             <CommandPaletteTrigger
               type="button"
               onClick={() => setPaletteOpen(true)}
-              aria-label="Buka Command Palette (Ctrl + K)"
+              aria-label="Open Command Palette (Ctrl + K)"
               title="Command Palette (Ctrl + K)"
             >
               <Search size={14} />
@@ -150,7 +150,7 @@ export function Navbar() {
                 target="_blank"
                 rel="noopener noreferrer"
                 download="CV_Muhamad_Rayhan_ATS_EN.pdf"
-                title="Unduh CV Muhamad Rayhan"
+                title="Download Muhamad Rayhan's CV"
               >
                 <FileDown size={14} />
                 <span>Resume</span>

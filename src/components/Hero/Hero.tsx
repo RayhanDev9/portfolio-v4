@@ -31,8 +31,7 @@ interface RoleRotatorProps {
 }
 
 /**
- * Sub-komponen terisolasi untuk animasi rotasi peran.
- * Mencegah re-render pada komponen induk Hero setiap interval berganti.
+ * Isolated role rotation component so interval ticks do not re-render Hero.
  */
 function RoleRotator({ roles }: RoleRotatorProps) {
   const [roleIndex, setRoleIndex] = useState(0);

@@ -135,17 +135,17 @@ export default function NotFoundPage() {
         >
           <ErrorCard>
             <ErrorCode>404</ErrorCode>
-            <ErrorTitle>Halaman Tidak Ditemukan</ErrorTitle>
+            <ErrorTitle>Page Not Found</ErrorTitle>
             <ErrorDescription>
-              Tautan yang Anda tuju mungkin telah dipindahkan, dihapus, atau alamat URL salah ketik.
+              The page you requested may have been moved, deleted, or the URL contains a typo.
             </ErrorDescription>
             <ButtonRow>
               <PrimaryButton to="/">
                 <ArrowLeft size={16} />
-                <span>Kembali ke Beranda</span>
+                <span>Back to Home</span>
               </PrimaryButton>
               <SecondaryButton to="/projects">
-                <span>Lihat Katalog Proyek</span>
+                <span>Browse Projects</span>
                 <ArrowRight size={16} />
               </SecondaryButton>
             </ButtonRow>

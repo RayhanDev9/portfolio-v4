@@ -48,7 +48,7 @@ export function Projects() {
           <SectionHeader>
             <SectionTitle>Selected Works</SectionTitle>
             <SectionSubtitle>
-              Proyek terpilih yang menunjukkan kemampuan arsitektur frontend.
+              Selected web applications, landing pages, and interactive builds across frontend and fullstack work.
             </SectionSubtitle>
           </SectionHeader>
         </motion.div>

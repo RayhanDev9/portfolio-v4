@@ -49,7 +49,7 @@ export function Footer() {
             </CopyrightText>
           </FooterBrandBlock>
 
-          <FooterNav aria-label="Footer Navigasi">
+          <FooterNav aria-label="Footer navigation">
             {FOOTER_LINKS.map((item) =>
               isHome ? (
                 <FooterNavLink key={item.href} href={item.href}>
@@ -66,13 +66,13 @@ export function Footer() {
 
         <FooterBottom>
           <TechCreditText>
-            Crafted with React 19, TypeScript &amp; styled-components
+            Built with React 19, TypeScript, and styled-components
           </TechCreditText>
 
           <BackToTopButton
             type="button"
             onClick={scrollToTop}
-            aria-label="Kembali ke bagian atas halaman"
+            aria-label="Scroll back to top"
           >
             <span>Back to Top</span>
             <ArrowUp size={14} />

@@ -65,19 +65,19 @@ export function ContactDirect() {
             <CopyButton
               type="button"
               onClick={handleCopyEmail}
-              aria-label="Salin alamat email"
+              aria-label="Copy email address"
             >
               {copied ? <Check size={14} /> : <Copy size={14} />}
-              <span>{copied ? 'Tersalin' : 'Salin'}</span>
-              {copied && <CopiedTooltip>Tersalin ke Clipboard!</CopiedTooltip>}
+              <span>{copied ? 'Copied' : 'Copy'}</span>
+              {copied && <CopiedTooltip>Copied to clipboard</CopiedTooltip>}
             </CopyButton>
 
             <DirectLinkBtn
               href={`mailto:${profileData.email}`}
-              aria-label="Kirim email via mail client"
+              aria-label="Open email in mail client"
             >
               <ExternalLink size={14} />
-              <span>Buka</span>
+              <span>Open</span>
             </DirectLinkBtn>
           </ActionBtnGroup>
         </ChannelRow>
@@ -89,7 +89,7 @@ export function ContactDirect() {
               <MessageSquare size={20} />
             </ChannelIconBox>
             <ChannelTextGroup>
-              <ChannelLabel>WhatsApp Langsung</ChannelLabel>
+              <ChannelLabel>Direct WhatsApp</ChannelLabel>
               <ChannelValue>+62 895 3256 03726</ChannelValue>
             </ChannelTextGroup>
           </ChannelInfo>
@@ -99,7 +99,7 @@ export function ContactDirect() {
               href="https://wa.me/62895325603726"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Kirim pesan WhatsApp"
+              aria-label="Send a WhatsApp message"
             >
               <ExternalLink size={14} />
               <span>Chat</span>
@@ -114,7 +114,7 @@ export function ContactDirect() {
               <MapPin size={20} />
             </ChannelIconBox>
             <ChannelTextGroup>
-              <ChannelLabel>Domisili &amp; Zona Waktu</ChannelLabel>
+              <ChannelLabel>Location &amp; Timezone</ChannelLabel>
               <ChannelValue>{profileData.location}</ChannelValue>
             </ChannelTextGroup>
           </ChannelInfo>
@@ -122,7 +122,7 @@ export function ContactDirect() {
 
         {/* Socials Connection */}
         <SocialsBlock>
-          <SocialsLabel>Terhubung di Saluran Lain</SocialsLabel>
+          <SocialsLabel>Other Channels</SocialsLabel>
           <SocialsRow>
             {profileData.socials.map((social) => (
               <SocialLinkItem

@@ -15,6 +15,7 @@ import {
   Code2,
 } from 'lucide-react';
 import { projectsData } from '../../data/projects';
+import { certificatesData } from '../../data/certificates';
 import { profileData } from '../../data/profile';
 import {
   PaletteBackdrop,
@@ -42,7 +43,7 @@ interface CommandPaletteProps {
 
 interface CommandItem {
   id: string;
-  group: 'Navigasi Cepat' | 'Studi Kasus Proyek' | 'Aksi Cepat';
+  group: 'Navigation' | 'Project Case Studies' | 'Quick Actions';
   title: string;
   subtitle?: string;
   icon: typeof Home;
@@ -86,9 +87,9 @@ export function CommandPalette({ isOpen, onClose }: CommandPaletteProps) {
   const navItems: CommandItem[] = [
     {
       id: 'nav-home',
-      group: 'Navigasi Cepat',
-      title: 'Halaman Beranda',
-      subtitle: 'Kembali ke intro, proyek unggulan, dan keahlian',
+      group: 'Navigation',
+      title: 'Home Page',
+      subtitle: 'Jump to intro, featured projects, and skills',
       icon: Home,
       action: () => {
         navigate('/');
@@ -98,9 +99,9 @@ export function CommandPalette({ isOpen, onClose }: CommandPaletteProps) {
     },
     {
       id: 'nav-projects',
-      group: 'Navigasi Cepat',
-      title: 'Katalog Semua Proyek',
-      subtitle: 'Lihat seluruh 10 proyek aplikasi dan landing page',
+      group: 'Navigation',
+      title: 'All Projects Catalogue',
+      subtitle: `Browse all ${projectsData.length} web apps, landing pages, and experiments`,
       icon: FolderGit2,
       action: () => {
         navigate('/projects');
@@ -110,9 +111,9 @@ export function CommandPalette({ isOpen, onClose }: CommandPaletteProps) {
     },
     {
       id: 'nav-certificates',
-      group: 'Navigasi Cepat',
-      title: 'Katalog Semua Sertifikat',
-      subtitle: 'Lihat 12 kredensial sertifikasi resmi & penghargaan',
+      group: 'Navigation',
+      title: 'All Certificates Catalogue',
+      subtitle: `Browse ${certificatesData.length} verified certifications and awards`,
       icon: Award,
       action: () => {
         navigate('/certificates');
@@ -122,9 +123,9 @@ export function CommandPalette({ isOpen, onClose }: CommandPaletteProps) {
     },
     {
       id: 'nav-contact',
-      group: 'Navigasi Cepat',
-      title: 'Hubungi Saya (Kontak)',
-      subtitle: 'Buka formulir pesan dan channel komunikasi langsung',
+      group: 'Navigation',
+      title: 'Contact',
+      subtitle: 'Open message form and direct contact channels',
       icon: MessageSquare,
       action: () => {
         navigate('/#contact');
@@ -136,7 +137,7 @@ export function CommandPalette({ isOpen, onClose }: CommandPaletteProps) {
 
   const projectItems: CommandItem[] = projectsData.map((project) => ({
     id: `project-${project.id}`,
-    group: 'Studi Kasus Proyek',
+    group: 'Project Case Studies',
     title: project.title,
     subtitle: `${project.category.toUpperCase()} • ${project.skills.slice(0, 3).join(', ')}`,
     icon: Code2,
@@ -151,9 +152,9 @@ export function CommandPalette({ isOpen, onClose }: CommandPaletteProps) {
       ? [
           {
             id: 'action-resume',
-            group: 'Aksi Cepat' as const,
-            title: 'Unduh CV / Resume ATS (PDF)',
-            subtitle: 'Buka salinan resume terbaru dalam format PDF',
+            group: 'Quick Actions' as const,
+            title: 'Download Resume / CV (PDF)',
+            subtitle: 'Open the latest ATS-friendly PDF resume',
             icon: FileDown,
             action: () => {
               window.open(profileData.resumeUrl, '_blank');
@@ -164,8 +165,8 @@ export function CommandPalette({ isOpen, onClose }: CommandPaletteProps) {
       : []),
     {
       id: 'action-email',
-      group: 'Aksi Cepat',
-      title: copiedEmail ? 'Email Berhasil Disalin!' : 'Salin Alamat Email',
+      group: 'Quick Actions',
+      title: copiedEmail ? 'Email Copied' : 'Copy Email Address',
       subtitle: profileData.email,
       icon: copiedEmail ? Check : Copy,
       action: () => {
@@ -174,9 +175,9 @@ export function CommandPalette({ isOpen, onClose }: CommandPaletteProps) {
     },
     {
       id: 'action-whatsapp',
-      group: 'Aksi Cepat',
-      title: 'Hubungi via WhatsApp',
-      subtitle: 'Kirim pesan instan langsung ke WhatsApp',
+      group: 'Quick Actions',
+      title: 'Chat on WhatsApp',
+      subtitle: 'Open a direct WhatsApp message',
       icon: ExternalLink,
       action: () => {
         window.open('https://wa.me/62895325603726', '_blank');
@@ -185,8 +186,8 @@ export function CommandPalette({ isOpen, onClose }: CommandPaletteProps) {
     },
     {
       id: 'action-github',
-      group: 'Aksi Cepat',
-      title: 'Buka Repositori GitHub',
+      group: 'Quick Actions',
+      title: 'Open GitHub Profile',
       subtitle: 'github.com/RayhanDev9',
       icon: ExternalLink,
       action: () => {
@@ -227,7 +228,7 @@ export function CommandPalette({ isOpen, onClose }: CommandPaletteProps) {
   };
 
   // Group items
-  const groups = ['Navigasi Cepat', 'Studi Kasus Proyek', 'Aksi Cepat'] as const;
+  const groups = ['Navigation', 'Project Case Studies', 'Quick Actions'] as const;
 
   return (
     <AnimatePresence>
@@ -252,13 +253,13 @@ export function CommandPalette({ isOpen, onClose }: CommandPaletteProps) {
               <SearchInputField
                 ref={inputRef}
                 type="text"
-                placeholder="Ketik navigasi, nama proyek, atau aksi..."
+                placeholder="Type a page, project name, or action..."
                 value={query}
                 onChange={(e) => {
                   setQuery(e.target.value);
                   setSelectedIndex(0);
                 }}
-                aria-label="Cari di Command Palette"
+                aria-label="Search command palette"
               />
               <EscKeyBadge>ESC</EscKeyBadge>
             </SearchHeader>
@@ -306,23 +307,23 @@ export function CommandPalette({ isOpen, onClose }: CommandPaletteProps) {
                   );
                 })
               ) : (
-                <EmptyNotice>Tidak ada hasil yang cocok dengan &ldquo;{query}&rdquo;</EmptyNotice>
+                <EmptyNotice>No matching results for &ldquo;{query}&rdquo;</EmptyNotice>
               )}
             </ResultsList>
 
             <PaletteFooter>
               <FooterKeyHints>
                 <span>
-                  <EscKeyBadge>↑</EscKeyBadge> <EscKeyBadge>↓</EscKeyBadge> Navigasi
+                  <EscKeyBadge>↑</EscKeyBadge> <EscKeyBadge>↓</EscKeyBadge> Navigate
                 </span>
                 <span>
-                  <EscKeyBadge>↵</EscKeyBadge> Pilih
+                  <EscKeyBadge>↵</EscKeyBadge> Select
                 </span>
                 <span>
-                  <EscKeyBadge>esc</EscKeyBadge> Tutup
+                  <EscKeyBadge>esc</EscKeyBadge> Close
                 </span>
               </FooterKeyHints>
-              <span>Command Palette v4</span>
+              <span>Command Palette</span>
             </PaletteFooter>
           </PaletteDialog>
         </PaletteBackdrop>

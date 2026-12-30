@@ -25,100 +25,100 @@ export interface CaseStudyDetail {
 export const caseStudiesData: Record<string, CaseStudyDetail> = {
   'kanban-management': {
     projectId: 'kanban-management',
-    tagline: 'Sistem manajemen tugas Kanban multi-divisi dengan isolasi data ketat, Hono API, dan Drizzle ORM MySQL.',
+    tagline: 'Multi-division Kanban task management system with strict API isolation, Hono, and Drizzle ORM MySQL.',
     problem:
-      'Tim lintas divisi membutuhkan ruang kerja tugas yang terpisah secara ketat agar data, diskusi internal, dan kalender tenggat antar divisi tidak bercampur, sekaligus tetap mudah dikelola oleh administrator platform.',
+      'Cross-division teams need separate task workspaces so tasks, internal discussions, and deadline calendars never leak across divisions, while platform administrators still need centralized control.',
     solution:
-      'Membangun aplikasi fullstack bersama tim kolaborator (Nikita & Bayu) menggunakan Next.js 15 App Router, Zustand, dan Zod di sisi frontend, serta Hono + Drizzle ORM + MySQL di sisi backend dengan isolasi berbasis division_id hingga level composite foreign key.',
+      'Built a fullstack application with team collaborators (Nikita & Bayu) using Next.js 15 App Router, Zustand, and Zod on the frontend, paired with Hono + Drizzle ORM + MySQL on the backend with division_id isolation enforced down to composite foreign keys.',
     architecture: [
       {
         title: 'Multi-Division Isolation & Composite Foreign Keys',
         reason:
-          'Menjaga isolasi data antar divisi di level API middleware dan skema 8 tabel MySQL menggunakan composite foreign keys berbasis division_id.',
+          'Enforces strict data isolation between divisions at both API middleware and the 8-table MySQL schema level using composite foreign keys on division_id.',
       },
       {
-        title: 'RBAC 3 Peran & HttpOnly Session Security',
+        title: '3-Role RBAC & HttpOnly Session Security',
         reason:
-          'Memisahkan akses platform_admin, division_admin, dan member dengan HttpOnly cookie (token SHA-256), password hash Argon2id, rate limit login, serta validasi CORS & CSRF.',
+          'Separates platform_admin, division_admin, and member access using HttpOnly cookies (SHA-256 session tokens), Argon2id password hashing, login rate limiting, and CORS/CSRF validation.',
       },
     ],
     keyFeatures: [
-      'Papan Kanban 3 kolom (To Do, In Progress, Done) dengan drag-and-drop dan penguncian status Done otomatis hingga checklist subtugas 100% selesai.',
-      'Kalender tenggat waktu (/calendar) dengan tampilan bulanan & mingguan yang memisahkan tugas terjadwal dan belum terjadwal.',
-      'Ruang diskusi internal divisi (/discussions) dengan polling berkala, quote reply, @mention autocomplete, dan indikator pesan belum terbaca.',
-      'Manajemen anggota & onboarding tautan undangan berbatas waktu (/members, /register-invite) serta konsol platform_admin.',
+      '3-column Kanban board (To Do, In Progress, Done) with drag-and-drop and automatic Done status locking until subtask checklists reach 100%.',
+      'Deadline calendar (/calendar) with monthly and weekly views separating scheduled and unscheduled tasks.',
+      'Division discussion room (/discussions) with polling updates, quote replies, @mention autocomplete, and unread indicators.',
+      'Member management, time-limited invite onboarding (/members, /register-invite), and a platform_admin console.',
     ],
     metricsOrLearnings:
-      'Mengimplementasikan arsitektur monorepo FE/BE terstruktur, kontrak tipe TypeScript strict antara Hono + Zod validator dan Next.js App Router, serta kolaborasi tim berbasis Git.',
+      'Implemented a structured FE/BE monorepo, strict TypeScript contracts between Hono + Zod validators and Next.js App Router, and Git-based team workflows.',
   },
   'the-wild-oasis': {
     projectId: 'the-wild-oasis',
-    tagline: 'Platform reservasi kabin berbasis Next.js App Router, Supabase, dan NextAuth v5.',
+    tagline: 'Cabin reservation platform built with Next.js App Router, Supabase, and NextAuth v5.',
     problem:
-      'Tamu membutuhkan pengalaman pemesanan kabin yang mulus tanpa konflik jadwal, dilengkapi otentikasi aman dan area khusus untuk mengelola maupun mengubah reservasi aktif.',
+      'Guests need a reliable cabin booking flow without date conflicts, backed by secure authentication and a dedicated area to manage or update active reservations.',
     solution:
-      'Mengembangkan aplikasi fullstack dengan Next.js 16 App Router dan React 19 Server Components. Menggunakan Supabase sebagai backend database, NextAuth v5 untuk sesi otentikasi tamu, serta react-day-picker dan date-fns untuk kalkulasi tanggal menginap secara presisi.',
+      'Built a fullstack app using Next.js 16 App Router and React 19 Server Components. Connected Supabase as the PostgreSQL backend, NextAuth v5 for guest sessions, and react-day-picker with date-fns for accurate stay date calculations.',
     architecture: [
       {
         title: 'Next.js App Router & Server Actions',
         reason:
-          'Memanfaatkan React Server Components untuk rendering data kabin secara cepat di sisi server serta Server Actions untuk mutasi reservasi yang aman tanpa endpoint API terpisah.',
+          'Uses React Server Components for fast server-side cabin rendering and Server Actions for safe reservation mutations without separate API boilerplate.',
       },
       {
         title: 'NextAuth v5 & Supabase Integration',
         reason:
-          'Mengamankan rute /account dengan middleware sesi NextAuth dan menyinkronkan profil tamu serta riwayat reservasi langsung ke database PostgreSQL di Supabase.',
+          'Protects /account routes with NextAuth session middleware and syncs guest profiles and reservation history directly with Supabase PostgreSQL.',
       },
     ],
     keyFeatures: [
-      'Katalog kabin interaktif dengan filter kapasitas tamu dan detail fasilitas.',
-      'Kalender pemesanan real-time yang otomatis menandai tanggal yang sudah terisi.',
-      'Area tamu terproteksi untuk melihat, mengedit, dan menghapus reservasi.',
-      'Otentikasi Google/OAuth berbasis NextAuth v5.',
+      'Interactive cabin catalogue with guest capacity filters and amenity details.',
+      'Real-time booking calendar that automatically blocks already-reserved dates.',
+      'Protected guest area to view, edit, and delete reservations.',
+      'Google/OAuth authentication powered by NextAuth v5.',
     ],
     metricsOrLearnings:
-      'Memperdalam pemahaman arsitektur Next.js App Router, pemisahan Server vs Client Components, dan optimasi mutasi data menggunakan Server Actions.',
+      'Strengthened practical understanding of Next.js App Router, Server vs Client Component boundaries, and Server Actions for data mutations.',
   },
   'uang-kas-kampus': {
     projectId: 'uang-kas-kampus',
-    tagline: 'Sistem manajemen kas kelas kampus fullstack dengan pelacakan multi-semester & audit mutasi real-time.',
+    tagline: 'Fullstack class treasury management system with multi-semester tracking and real-time mutation audits.',
     problem:
-      'Pencatatan kas mahasiswa secara manual sering kali menimbulkan selisih saldo, kesulitan mengelola pergantian semester akademik, ketiadaan transparansi pengeluaran belanja kelas, serta lambatnya proses rekapitulasi data mahasiswa.',
+      'Manual class treasury tracking often causes balance discrepancies, makes semester transitions messy, hides expense details, and slows down student payment recaps.',
     solution:
-      'Membangun aplikasi web fullstack (Vue 3 + Node.js/Express) dengan TanStack Query untuk caching data reaktif. Mengimplementasikan kalkulasi saldo kas bersih real-time, otentikasi PIN bendahara, drawer riwayat audit mutasi uang keluar-masuk, serta modul impor/ekspor spreadsheet Excel.',
+      'Built a fullstack web app (Vue 3 + Node.js/Express) with TanStack Query for reactive data caching. Implemented real-time net balance calculation, treasurer PIN authentication, an interactive cash-flow audit drawer, and Excel spreadsheet import/export.',
     architecture: [
       {
         title: 'Multi-Semester Context & Selective Query Invalidation',
         reason:
-          'Memisahkan data per semester akademik dan mengotomatiskan refetching query kas, pengeluaran, dan history seketika setelah mutasi berhasil.',
+          'Separates records per academic semester and automatically refetches treasury, expense, and history queries right after a mutation succeeds.',
       },
       {
         title: 'Modular Vue 3 Composables (useKas, usePengeluaran, useSemester)',
         reason:
-          'Mengisolasi logika bisnis dan kontrak API ke dalam modul mandiri, menjaga komponen UI tetap deklaratif dan mudah dipelihara.',
+          'Isolates business logic and API contracts into standalone modules, keeping UI components declarative and easy to maintain.',
       },
       {
         title: 'Secured Express REST API with Header PIN Authentication',
         reason:
-          'Mengamankan mutasi kritis (pencatatan belanja kas dan pergantian status semester) menggunakan verifikasi PIN bendahara via header x-admin-pin.',
+          'Protects critical mutations (recording expenses and switching active semesters) using treasurer PIN verification via the x-admin-pin header.',
       },
       {
         title: 'Automated Spreadsheet Parsing & Export Engine',
         reason:
-          'Memproses upload file .xlsx/.csv langsung di browser dan server untuk migrasi data massal mahasiswa dengan validasi baris instan.',
+          'Processes .xlsx/.csv uploads in the browser and server for bulk student data migration with instant row validation.',
       },
     ],
     keyFeatures: [
-      'Kalkulasi saldo kas bersih real-time: (Kas Mahasiswa + Pemasukan Lain) - Total Belanja',
-      'Manajemen arsip dan switcher multi-semester aktif tanpa reload halaman',
-      'Audit trail mutasi uang keluar dan masuk via drawer riwayat interaktif',
-      'Impor dan ekspor rekapitulasi kas kelas ke format spreadsheet Microsoft Excel (.xlsx)',
-      'Dual view responsif: Data table bernomor di desktop dan kartu interaktif di mobile',
+      'Real-time net balance calculation: (Student Dues + Other Income) - Total Expenses.',
+      'Archive management and active multi-semester switcher without page reloads.',
+      'Cash-in and cash-out audit trail via an interactive history drawer.',
+      'Import and export class treasury recaps to Microsoft Excel (.xlsx) format.',
+      'Responsive dual view: numbered data tables on desktop and interactive cards on mobile.',
     ],
     metricsOrLearnings:
-      'Penerapan query caching dan invalidasi selektif memangkas waktu tunggu pembaruan data hingga di bawah 200ms saat bendahara mencatat transaksi baru.',
+      'Query caching and selective invalidation cut data update wait times to under 200ms whenever the treasurer records a new transaction.',
     codeSnippet: {
-      title: 'Arsitektur Composable: Manajemen Belanja Kas (Cash Out)',
+      title: 'Composable Architecture: Expense Management (Cash Out)',
       filename: 'src/composables/usePengeluaran.js',
       language: 'javascript',
       code: `import { useQuery, useMutation, useQueryClient } from '@tanstack/vue-query';
@@ -143,7 +143,7 @@ export function usePengeluaran(semesterId) {
         headers: { 'x-admin-pin': newExpense.pin },
       }),
     onSuccess: () => {
-      // Invalidate query terkait agar saldo bersih langsung sinkron
+      // Invalidate related queries so net balance syncs immediately
       queryClient.invalidateQueries(['pengeluaran']);
       queryClient.invalidateQueries(['kas']);
       queryClient.invalidateQueries(['history']);
@@ -153,48 +153,48 @@ export function usePengeluaran(semesterId) {
   return { pengeluaranQuery, createPengeluaran };
 }`,
       explanation:
-        'Composable usePengeluaran mengelola fetching dan mutasi uang keluar kelas secara reaktif, sekaligus mengotomatiskan invalidasi cache saldo kas bersih seketika transaksi baru tersimpan.',
+        'The usePengeluaran composable manages fetching and mutating outgoing expenses reactively while automatically invalidating net balance caches when a new transaction is saved.',
     },
   },
   'dapur-rasa': {
     projectId: 'dapur-rasa',
-    tagline: 'Aplikasi e-commerce kuliner modern dengan instant search & state caching.',
+    tagline: 'Culinary e-commerce app with instant search and state caching.',
     problem:
-      'Aplikasi katalog makanan membutuhkan pencarian item instan tanpa memicu re-render berat, sinkronisasi state keranjang belanja yang persisten di seluruh rute, dan penghapusan network request berulang untuk data menu yang relatif statis.',
+      'A food catalogue app needs instant item search without heavy re-renders, persistent cart state across routes, and fewer redundant network requests for relatively static menu data.',
     solution:
-      'Membangun antarmuka reaktif menggunakan Vue 3 Composition API. State keranjang dikelola secara modular via Pinia store, sementara fetching dan caching data menu ditangani oleh TanStack Vue Query dengan konfigurasi stale-while-revalidate.',
+      'Built a reactive interface with Vue 3 Composition API. Cart state is managed modularly via a Pinia store, while menu fetching and caching are handled by TanStack Vue Query with stale-while-revalidate.',
     architecture: [
       {
         title: 'Vue 3 Composition API & Composables',
         reason:
-          'Memisahkan logika pencarian, filter kategori, dan pagination ke dalam fungsi composable terisolasi, menjaga komponen presentasional tetap ramping.',
+          'Separates search, category filtering, and pagination logic into isolated composables, keeping presentational components lean.',
       },
       {
         title: 'Pinia Modular Store',
         reason:
-          'Menyediakan type safety TypeScript penuh tanpa boilerplate mutations/actions yang rumit seperti Vuex, dengan sinkronisasi local storage otomatis.',
+          'Provides full TypeScript type safety without Vuex mutation boilerplate, plus automatic local storage synchronization.',
       },
       {
         title: 'TanStack Vue Query',
         reason:
-          'Mengurangi network call hingga 60% melalui caching memori cerdas, background refetching saat window focus, dan penanganan loading/error state terstandarisasi.',
+          'Reduces network calls by up to 60% through smart in-memory caching, background refetching on window focus, and standardized loading/error states.',
       },
       {
         title: 'Vue Router Navigation Guards',
         reason:
-          'Menjamin validasi parameter rute sebelum rendering halaman menu dan checkout dilakukan.',
+          'Validates route parameters before rendering menu and checkout pages.',
       },
     ],
     keyFeatures: [
-      'Pencarian instan dengan filtering multi-kategori real-time',
-      'Manajemen keranjang belanja dengan kalkulasi kuantitas dan total harga instan',
-      'Caching query data menu dengan mekanisme background revalidation',
-      'Layout responsif mobile-to-desktop dengan adaptasi grid fleksibel',
+      'Instant search with real-time multi-category filtering.',
+      'Cart management with live quantity and total price calculation.',
+      'Menu query caching with background revalidation.',
+      'Mobile-to-desktop responsive layout with an adaptive grid.',
     ],
     metricsOrLearnings:
-      'Pemisahan logika filter ke dalam composables mandiri mempermudah testing fungsional dan menurunkan duplikasi kode logika antarmuka hingga 40%.',
+      'Extracting filter logic into standalone composables simplified functional testing and cut UI logic duplication by 40%.',
     codeSnippet: {
-      title: 'Arsitektur State: Pinia Store Keranjang Belanja',
+      title: 'State Architecture: Pinia Shopping Cart Store',
       filename: 'src/stores/cart.ts',
       language: 'typescript',
       code: `import { defineStore } from 'pinia';
@@ -233,280 +233,280 @@ export const useCartStore = defineStore('cart', () => {
   return { items, totalCount, totalPrice, addItem, updateQuantity };
 });`,
       explanation:
-        'Menggunakan Vue 3 Composition API di dalam Pinia untuk reaktivitas murni, type safety penuh tanpa mutasi Vuex lama, dan pemisahan state cart dari presentasi UI.',
+        'Uses Vue 3 Composition API inside Pinia for clean reactivity, full type safety without legacy Vuex mutations, and clear separation between cart state and UI.',
     },
   },
 
   'fast-react-pizza': {
     projectId: 'fast-react-pizza',
-    tagline: 'Sistem pemesanan pizza interaktif dengan pelacakan order dan sinkronisasi global state.',
+    tagline: 'Interactive pizza ordering system with live order tracking and global state sync.',
     problem:
-      'Alur pemesanan makanan cepat saji membutuhkan pembaruan kuantitas produk secara instan, validasi keranjang belanja sebelum checkout, navigasi multi-step tanpa reload, dan pelacakan status pesanan berbasis ID unik.',
+      'A fast-food ordering flow requires instant item quantity updates, cart validation before checkout, multi-step navigation without reloads, and order status tracking by unique ID.',
     solution:
-      'Mengembangkan Single Page Application (SPA) berbasis React 18 dengan Redux Toolkit untuk mengelola state keranjang belanja multi-level. Integrasi React Router v6 Data Loaders digunakan untuk menangani pengambilan data menu dan submit pesanan secara deklaratif.',
+      'Built a React 18 Single Page Application (SPA) with Redux Toolkit to manage multi-level cart state. Integrated React Router v6 Data Loaders and Actions to handle menu fetching and order submission declaratively.',
     architecture: [
       {
         title: 'Redux Toolkit (RTK) Slice Pattern',
         reason:
-          'Mengorganisir state keranjang belanja (tambah, kurangi kuantitas, hapus item, reset) ke dalam slice independen dengan reducers yang bersih dan terprediksi.',
+          'Organizes cart state (add, update quantity, remove item, clear) into an independent slice with predictable reducers.',
       },
       {
         title: 'React Router Data Loaders & Actions',
         reason:
-          'Memisahkan proses fetching data dari lifecycle komponen (useEffect) dan memindahkan logika submit form order langsung ke route actions.',
+          'Decouples data fetching from component useEffect lifecycles and moves order form submission directly into route actions.',
       },
       {
         title: 'Tailwind CSS Utility Architecture',
         reason:
-          'Memastikan konsistensi sistem spacing dan breakpoint responsif untuk alur pemesanan cepat pada perangkat mobile.',
+          'Keeps spacing and responsive breakpoints consistent for fast mobile ordering.',
       },
     ],
     keyFeatures: [
-      'Sinkronisasi kuantitas pesanan pizza secara live di header dan daftar menu',
-      'Formulir pemesanan dengan validasi nomor telepon dan geolokasi otomatis',
-      'Halaman pelacakan status pesanan real-time berbasis order ID',
-      'Prioritas pesanan (priority order toggle) dengan kalkulasi biaya tambahan otomatis',
+      'Live pizza quantity sync across the header and menu list.',
+      'Order form with phone number validation and automatic geolocation.',
+      'Real-time order status tracking page by order ID.',
+      'Priority order toggle with automatic surcharge calculation.',
     ],
     metricsOrLearnings:
-      'Pemanfaatan React Router Data Loaders menghilangkan "waterfall request" dan menyederhanakan penanganan asynchronous error boundaries.',
+      'Using React Router Data Loaders eliminated request waterfalls and simplified asynchronous error boundary handling.',
   },
 
   'danu-satya': {
     projectId: 'danu-satya',
-    tagline: 'Situs web portofolio profesional untuk Graphic & Motion Designer.',
+    tagline: 'Production portfolio website for a Graphic & Motion Designer.',
     problem:
-      'Klien desainer membutuhkan platform showcase karya yang berkarakter gelap, memuat aset media grafis resolusi tinggi tanpa penundaan rendering awal (LCP), dan memiliki tipografi yang presisi.',
+      'The designer needed a dark-themed showcase platform that loads high-resolution graphic media without delaying initial rendering (LCP) and maintains sharp typography.',
     solution:
-      'Membangun portofolio menggunakan React 19 dan TypeScript yang dipadukan dengan Tailwind CSS v4. Mengoptimalkan gambar ke format AVIF/WebP modern dan mengonfigurasi domain produksi khusus.',
+      'Built the portfolio with React 19, TypeScript, and Tailwind CSS v4. Optimized media assets to AVIF/WebP formats and configured a custom production domain.',
     architecture: [
       {
         title: 'React 19 & TypeScript Strict Mode',
         reason:
-          'Menjamin stabilitas tipe data untuk metadata proyek dan media showcase, mencegah runtime errors.',
+          'Ensures type stability for project metadata and media showcases, preventing runtime errors.',
       },
       {
         title: 'Tailwind CSS v4 Layout Engine',
         reason:
-          'Pemanfaatan CSS variables modern untuk membangun palet tema gelap dengan kontras visual WCAG-compliant.',
+          'Uses modern CSS variables to build a dark theme palette with WCAG-compliant contrast.',
       },
       {
         title: 'Custom Domain & Production DNS',
         reason:
-          'Konfigurasi DNS record A/CNAME dan sertifikat SSL/TLS otomatis untuk domain danusatya.my.id.',
+          'Configured A/CNAME DNS records and automatic SSL/TLS certificates for danusatya.my.id.',
       },
     ],
     keyFeatures: [
-      'Showcase galeri desain responsif dengan grid adaptif',
-      'Media preview berkualitas tinggi dengan pemuatan gambar teroptimasi',
-      'Tipografi modern dan penataan hierarki visual yang tajam',
-      'Tautan kontak langsung dan saluran media sosial terintegrasi',
+      'Responsive design gallery with an adaptive grid.',
+      'High-resolution media previews with optimized image loading.',
+      'Clean typography and clear visual hierarchy.',
+      'Integrated direct contact links and social channels.',
     ],
     metricsOrLearnings:
-      'Optimasi format aset grafis ke AVIF berhasil memangkas ukuran transfer media hingga 65% tanpa penurunan ketajaman visual.',
+      'Converting graphic assets to AVIF reduced media transfer size by up to 65% while preserving visual sharpness.',
   },
 
   'siap-kerja': {
     projectId: 'siap-kerja',
-    tagline: 'Platform kesiapan karir kolaboratif dengan integrasi kecerdasan buatan.',
+    tagline: 'Collaborative career readiness platform with AI-powered recommendations.',
     problem:
-      'Pencari kerja pemula kesulitan memetakan jalur karir yang sesuai dengan keterampilan mereka, membutuhkan rekomendasi jalur belajar terarah, serta modul persiapan wawancara terpadu.',
+      'Entry-level job seekers struggle to map career paths that match their skills and need structured learning roadmaps and interview preparation modules.',
     solution:
-      'Berkolaborasi dalam tim lintas disiplin (FE, BE, UI/UX) untuk membangun platform web interaktif. Mengintegrasikan endpoint Google Gemini AI untuk analisis profil pengguna dan rekomendasi karir cerdas.',
+      'Collaborated in a cross-functional team (FE, BE, UI/UX) to build an interactive web platform. Integrated Google Gemini AI endpoints for user profile analysis and career recommendations.',
     architecture: [
       {
         title: 'Team Git Collaboration Workflow',
         reason:
-          'Menerapkan feature branch, pull request reviews, dan integrasi kode terstruktur bersama tim FE/BE.',
+          'Applied feature branching, pull request reviews, and structured code integration across FE and BE.',
       },
       {
         title: 'Redux Toolkit Asynchronous Thunks',
         reason:
-          'Mengelola state asynchronous kompleks saat memproses permintaan analisis rekomendasi karir dari model AI.',
+          'Managed complex async states when processing AI career recommendation requests.',
       },
       {
-        title: 'Framer Motion Interaction',
+        title: 'Framer Motion Interactions',
         reason:
-          'Memberikan umpan balik visual yang responsif pada transisi kuis asesmen dan kartu rekomendasi.',
+          'Added responsive visual feedback for assessment quiz transitions and recommendation cards.',
       },
     ],
     keyFeatures: [
-      'Asesmen minat dan kompetensi dengan visualisasi skor interaktif',
-      'Rekomendasi karir berbasis model AI dengan penjabaran roadmap belajar',
-      'Modul persiapan karir dan tips wawancara terstruktur',
-      'Dashboard pengguna responsif untuk melacak progres kesiapan kerja',
+      'Interest and skill assessment with interactive score visualization.',
+      'AI-powered career recommendations with structured learning roadmaps.',
+      'Career preparation modules and interview tips.',
+      'Responsive user dashboard for tracking readiness progress.',
     ],
     metricsOrLearnings:
-      'Kolaborasi tim lintas divisi melatih sinkronisasi kontrak API (API schema contract) dan kedisiplinan alur merge conflict resolution.',
+      'Cross-functional teamwork strengthened API schema alignment and Git merge conflict resolution discipline.',
   },
 
   'tk-paud-permata': {
     projectId: 'tk-paud-permata',
-    tagline: 'Profil web resmi institusi pendidikan anak usia dini dengan domain kustom.',
+    tagline: 'Official early childhood education web profile with a custom domain.',
     problem:
-      'Institusi pendidikan membutuhkan media informasi resmi yang mudah diakses orang tua murid melalui perangkat seluler, memuat program belajar, dan terindeks di mesin pencari lokal.',
+      'The school needed an official information portal easily accessible to parents on mobile devices, highlighting learning programs and ranking in local search.',
     solution:
-      'Membangun situs web profil institusi berbasis web standards (HTML5/CSS3/JavaScript) dengan struktur semantik ramah SEO, tata letak mobile-first, dan domain produksi resmi permatabelajar.my.id.',
+      'Built an institutional profile site using web standards (HTML5/CSS3/JavaScript) with SEO-friendly semantic markup, mobile-first layout, and the custom domain permatabelajar.my.id.',
     architecture: [
       {
         title: 'Semantic HTML5 & OpenGraph Metadata',
         reason:
-          'Memastikan dokumen terstruktur rapi untuk mesin perayap (web crawlers) dan menghasilkan pratinjau media sosial yang akurat.',
+          'Structures the document cleanly for web crawlers and generates accurate social media link previews.',
       },
       {
         title: 'Mobile-First Responsive CSS',
         reason:
-          'Menyesuaikan antarmuka secara optimal untuk orang tua murid yang mayoritas mengakses via smartphone.',
+          'Optimizes the interface for parents browsing primarily on smartphones.',
       },
     ],
     keyFeatures: [
-      'Ringkasan program kurikulum dan kegiatan belajar anak',
-      'Galeri fasilitas sekolah dan profil pendidik',
-      'Integrasi Google Maps lokasi sekolah dan tombol kontak langsung',
-      'Informasi penerimaan peserta didik baru (PPDB)',
+      'Curriculum overview and student activity highlights.',
+      'School facility gallery and educator profiles.',
+      'Embedded Google Maps location and direct contact buttons.',
+      'New student enrollment (PPDB) information.',
     ],
     metricsOrLearnings:
-      'Penyusunan markup semantik dan optimasi metadata berhasil menempatkan nama institusi pada halaman pertama hasil pencarian lokal.',
+      'Semantic markup and metadata optimization placed the school name on the first page of local search results.',
   },
 
   'mading-kampus': {
     projectId: 'mading-kampus',
-    tagline: 'Portal majalah dinding digital kampus untuk publikasi artikel dan kegiatan.',
+    tagline: 'Digital campus bulletin board for publishing student articles and events.',
     problem:
-      'Penyebaran informasi kegiatan mahasiswa dan publikasi tulisan kampus di media fisik terbatas jangkauannya serta sulit diarsipkan secara kronologis.',
+      'Physical campus bulletin boards have limited reach and make it difficult to archive student articles and event announcements chronologically.',
     solution:
-      'Mengembangkan portal mading digital bersama tim pengembang. Mengimplementasikan antarmuka pembacaan artikel yang nyaman, sistem kategorisasi postingan, dan formulir pengajuan artikel.',
+      'Developed a digital campus magazine portal with a team of developers. Implemented a readable article layout, post categorization, and an article submission form.',
     architecture: [
       {
         title: 'Tailwind CSS Component Structure',
         reason:
-          'Mempercepat pembangunan layout artikel, kartu informasi, dan papan pengumuman dengan konsistensi styling antartim.',
+          'Speeds up building article layouts, info cards, and announcement boards with consistent team-wide styling.',
       },
       {
         title: 'REST API Data Consumption',
         reason:
-          'Menghubungkan antarmuka frontend dengan backend service untuk menampilkan data artikel terkini secara dinamis.',
+          'Connects the frontend interface to backend services to display the latest articles dynamically.',
       },
     ],
     keyFeatures: [
-      'Papan pengumuman kegiatan kampus dengan label kategori terorganisir',
-      'Halaman baca artikel dengan tipografi yang nyaman di mata',
-      'Formulir kontribusi artikel untuk mahasiswa',
-      'Desain responsif yang mudah dinavigasi di berbagai ukuran layar',
+      'Campus announcement board with organized category tags.',
+      'Readable article view with balanced typography.',
+      'Article submission form for student contributors.',
+      'Responsive design across mobile and desktop screens.',
     ],
     metricsOrLearnings:
-      'Penyelarasan tipe data API antara frontend dan backend sejak awal sprint menghindarkan bug tipe data saat rendering daftar artikel.',
+      'Aligning API data types between frontend and backend early in the sprint prevented type mismatches during list rendering.',
   },
 
   'store-radeva': {
     projectId: 'store-radeva',
-    tagline: 'Katalog produk e-commerce interaktif dengan manipulasi DOM murni.',
+    tagline: 'Interactive e-commerce product catalogue built with vanilla DOM manipulation.',
     problem:
-      'Kebutuhan demonstrasi katalog produk interaktif dengan fitur filter kategori dan keranjang belanja tanpa ketergantungan pada pustaka pihak ketiga.',
+      'Needed an interactive product catalogue demo with category filtering and a shopping cart without relying on third-party frameworks.',
     solution:
-      'Membangun sistem katalog belanja berbasis JavaScript murni (vanilla), memanfaatkan CSS Grid untuk tata letak barang dan Event Delegation untuk interaktivitas komponen yang efisien.',
+      'Built a vanilla JavaScript shopping catalogue using CSS Grid for product layout and Event Delegation for efficient component interactivity.',
     architecture: [
       {
         title: 'Event Delegation Pattern',
         reason:
-          'Menempatkan listener pada container induk untuk menangani aksi klik kartu produk secara efisien tanpa membuat ratusan listener individual.',
+          'Attaches listeners to the parent container to handle product card clicks efficiently without creating hundreds of individual listeners.',
       },
       {
         title: 'CSS Grid & Flexbox Hybrid',
         reason:
-          'Menyusun kartu produk agar tetap sejajar dan memiliki tinggi seragam pada berbagai resolusi layar.',
+          'Keeps product cards aligned with uniform heights across screen resolutions.',
       },
     ],
     keyFeatures: [
-      'Katalog kartu produk interaktif dengan informasi harga dan rating',
-      'Filter kategori produk secara instan di sisi klien',
-      'Pratinjau keranjang belanja dengan kalkulasi total belanja dinamis',
+      'Interactive product cards with pricing and rating details.',
+      'Instant client-side category filtering.',
+      'Shopping cart preview with dynamic total calculation.',
     ],
     metricsOrLearnings:
-      'Mendalami mekanisme dasar peramban (DOM lifecycle & event bubbling) memberikan fondasi yang kuat sebelum beralih ke framework reaktif seperti React dan Vue.',
+      'Working directly with browser internals (DOM lifecycle and event bubbling) built a solid foundation before moving to React and Vue.',
   },
 
   'company-profile-isc': {
     projectId: 'company-profile-isc',
-    tagline: 'Landing page profil komunitas mahasiswa Informatics Study Club (ISC).',
+    tagline: 'Community landing page for the Informatics Study Club (ISC).',
     problem:
-      'Organisasi mahasiswa memerlukan media representasi online untuk memperkenalkan divisi teknologi, dokumentasi kegiatan, dan jadwal workshop kepada calon anggota.',
+      'The student organization needed an online presence to introduce its tech divisions, event documentation, and workshop schedules to prospective members.',
     solution:
-      'Merancang antarmuka profil organisasi dengan estetika modern, mikro-transisi CSS yang halus, dan navigasi anchor point yang jelas.',
+      'Designed an organization profile interface with clean CSS transitions and clear anchor-point navigation.',
     architecture: [
       {
         title: 'Modular CSS & Transitions',
         reason:
-          'Menerapkan transisi hover yang snappy pada kartu divisi dan pembicara workshop.',
+          'Applies snappy hover transitions to division cards and workshop speaker profiles.',
       },
       {
         title: 'Clean Architecture Pattern',
         reason:
-          'Memisahkan struktur HTML konten, styling eksternal, dan interaktivitas JavaScript secara teratur.',
+          'Separates HTML content structure, external stylesheets, and JavaScript interactivity.',
       },
     ],
     keyFeatures: [
-      'Showcase struktur divisi teknologi (Web Dev, Networking, Mobile Dev)',
-      'Jadwal lokakarya dan linimasa kegiatan komunitas',
-      'Formulir pendaftaran anggota baru dan saluran kontak sosial',
+      'Tech division showcase (Web Dev, Networking, Mobile Dev).',
+      'Workshop schedule and community activity timeline.',
+      'New member registration form and social contact links.',
     ],
     metricsOrLearnings:
-      'Konsistensi penataan hierarki heading dan white space terbukti meningkatkan kejelasan alur baca pengunjung.',
+      'Consistent heading hierarchy and intentional white space improved readability across sections.',
   },
 
   'pig-game': {
     projectId: 'pig-game',
-    tagline: 'Permainan dadu interaktif berbasis giliran dua pemain dengan manajemen logika skor.',
+    tagline: 'Turn-based two-player browser dice game with score state logic.',
     problem:
-      'Pengembangan logika permainan browser berbasis giliran yang membutuhkan evaluasi kondisi menang (100 poin), akumulasi skor sementara, dan reset ronde saat angka 1 muncul.',
+      'Implementing turn-based browser game logic requiring a 100-point win check, temporary round score accumulation, and round resets when rolling a 1.',
     solution:
-      'Mengimplementasikan seluruh alur permainan menggunakan logika JavaScript modular, manipulasi class CSS untuk penanda pemain aktif, dan penanganan event klik dadu.',
+      'Implemented the full game loop using modular JavaScript logic, CSS class toggling for active player indicators, and dice roll event handling.',
     architecture: [
       {
         title: 'State Machine Logic',
         reason:
-          'Mengelola giliran pemain aktif (player 0 vs player 1), skor ronde, dan skor total dalam objek state yang terisolasi.',
+          'Manages active player turns (player 0 vs player 1), round scores, and total scores in an isolated state object.',
       },
       {
         title: 'DOM UI Synchronization',
         reason:
-          'Sinkronisasi visual dadu animasi dan update skor secara instan setiap tombol diaktifkan.',
+          'Updates dice visuals and scores immediately whenever action buttons are triggered.',
       },
     ],
     keyFeatures: [
-      'Mekanisme lempar dadu acak dengan aset visual dadu dinamis',
-      'Fitur simpan skor (hold score) dan pengalihan giliran otomatis',
-      'Deteksi otomatis kondisi kemenangan 100 poin dengan penonaktifan tombol',
-      'Tombol mulai ulang (new game) yang mereset seluruh state ke nilai awal',
+      'Random dice roll mechanic with dynamic dice face assets.',
+      'Hold score feature with automatic turn switching.',
+      'Automatic 100-point win detection that locks gameplay controls.',
+      'New Game button that resets all state to initial values.',
     ],
     metricsOrLearnings:
-      'Studi kasus ini memperdalam pemahaman tentang immutability state dan alur eksekusi logika kondisional dalam lingkungan JavaScript.',
+      'Deepened understanding of state immutability and conditional execution flow in JavaScript.',
   },
 
   'first-portfolio': {
     projectId: 'first-portfolio',
-    tagline: 'Tonggak portofolio personal pertama dalam eksplorasi standar web murni.',
+    tagline: 'First personal portfolio milestone built with pure web standards.',
     problem:
-      'Langkah awal dalam merangkum hasil pembelajaran dasar pengembangan web, memahami alur deployment, dan menyusun tata letak antarmuka yang rapi.',
+      'An initial step to consolidate early web development practice, understand deployment workflows, and structure a clean interface.',
     solution:
-      'Membangun situs web statis berbasis HTML5 dan CSS3 murni dengan implementasi Flexbox layout, navigasi link, dan deployment pertama ke platform Vercel.',
+      'Built a static website using pure HTML5 and CSS3 with Flexbox layouts, link navigation, and a first deployment on Vercel.',
     architecture: [
       {
         title: 'Vanilla Web Standards',
         reason:
-          'Fondasi dasar tanpa framework untuk menguasai box model, positioning, dan alur dokumen HTML murni.',
+          'A framework-free foundation to master the box model, positioning, and pure HTML document flow.',
       },
       {
         title: 'Cloud Deployment Workflow',
         reason:
-          'Pengenalan pertama alur kerja integrasi Git dan deployment otomatis pada cloud platform hosting.',
+          'First hands-on experience with Git integration and automated cloud hosting deployments.',
       },
     ],
     keyFeatures: [
-      'Profil perkenalan diri dan daftar keahlian dasar',
-      'Galeri mini proyek awal latihan coding',
-      'Tautan media sosial dan kontak sederhana',
+      'Personal introduction and foundational skill list.',
+      'Mini gallery of early coding practice projects.',
+      'Social media links and simple contact section.',
     ],
     metricsOrLearnings:
-      'Menjadi bukti milestone awal perjalanan dari kode statis pertama hingga berkembang menjadi pengembang frontend yang menguasai ekosistem React 19 dan TypeScript.',
+      'Marks the starting point from static HTML/CSS pages to building fullstack applications with React 19, Next.js, and TypeScript.',
   },
 };

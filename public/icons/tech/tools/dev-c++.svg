@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="devcpp-circle">
+      <circle cx="256" cy="256" r="256" />
+    </clipPath>
+
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BA0000" />
+      <stop offset="55%" stop-color="#9B0000" />
+      <stop offset="100%" stop-color="#7A0000" />
+    </linearGradient>
+
+    <linearGradient id="wave-mid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DF1914" />
+      <stop offset="100%" stop-color="#B80808" />
+    </linearGradient>
+
+    <linearGradient id="wave-bright" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F23026" />
+      <stop offset="100%" stop-color="#D4130E" />
+    </linearGradient>
+  </defs>
+
+  
+  <g clip-path="url(#devcpp-circle)">
+    <rect width="512" height="512" fill="url(#bg-dark)" />
+
+    
+    <path d="M 270 -10 C 350 25, 365 140, 325 220 C 285 300, 175 275, 135 355 C 105 415, 145 480, 215 522 L 522 522 L 522 -10 Z" fill="url(#wave-mid)" />
+
+    
+    <path d="M 435 55 C 460 175, 410 275, 320 315 C 245 348, 210 415, 255 522 L 522 522 L 522 55 Z" fill="url(#wave-bright)" />
+
+    
+    <path d="M 485 165 C 455 295, 375 380, 315 522 L 522 522 L 522 165 Z" fill="#C90E0B" />
+  </g>
+
+  
+  <g fill="#FFFFFF">
+    
+    <path fill-rule="evenodd" d="M 82 122 H 132 C 172 122, 192 146, 192 190 C 192 234, 172 258, 132 258 H 82 Z
+         M 106 144 V 236 H 130 C 155 236, 167 220, 167 190 C 167 160, 155 144, 130 144 Z" />
+    
+    <path d="M 214 122 H 302 V 144 H 238 V 178 H 296 V 200 H 238 V 236 H 302 V 258 H 214 Z" />
+    
+    <path d="M 316 122 H 342 L 374 224 L 406 122 H 432 L 387 258 H 361 Z" />
+  </g>
+
+  
+  <g fill="#FFFFFF">
+    
+    <path d="M 184 309
+         A 57 68 0 1 0 184 397
+         L 166 383
+         A 34 46 0 1 1 166 323
+         Z" />
+    
+    <rect x="210" y="342" width="96" height="22" />
+    <rect x="247" y="305" width="22" height="96" />
+    
+    <rect x="330" y="342" width="96" height="22" />
+    <rect x="367" y="305" width="22" height="96" />
+  </g>
+</svg>

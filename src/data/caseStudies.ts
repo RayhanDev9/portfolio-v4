@@ -23,6 +23,62 @@ export interface CaseStudyDetail {
 }
 
 export const caseStudiesData: Record<string, CaseStudyDetail> = {
+  'kanban-management': {
+    projectId: 'kanban-management',
+    tagline: 'Sistem manajemen tugas Kanban multi-divisi dengan isolasi data ketat, Hono API, dan Drizzle ORM MySQL.',
+    problem:
+      'Tim lintas divisi membutuhkan ruang kerja tugas yang terpisah secara ketat agar data, diskusi internal, dan kalender tenggat antar divisi tidak bercampur, sekaligus tetap mudah dikelola oleh administrator platform.',
+    solution:
+      'Membangun aplikasi fullstack bersama tim kolaborator (Nikita & Bayu) menggunakan Next.js 15 App Router, Zustand, dan Zod di sisi frontend, serta Hono + Drizzle ORM + MySQL di sisi backend dengan isolasi berbasis division_id hingga level composite foreign key.',
+    architecture: [
+      {
+        title: 'Multi-Division Isolation & Composite Foreign Keys',
+        reason:
+          'Menjaga isolasi data antar divisi di level API middleware dan skema 8 tabel MySQL menggunakan composite foreign keys berbasis division_id.',
+      },
+      {
+        title: 'RBAC 3 Peran & HttpOnly Session Security',
+        reason:
+          'Memisahkan akses platform_admin, division_admin, dan member dengan HttpOnly cookie (token SHA-256), password hash Argon2id, rate limit login, serta validasi CORS & CSRF.',
+      },
+    ],
+    keyFeatures: [
+      'Papan Kanban 3 kolom (To Do, In Progress, Done) dengan drag-and-drop dan penguncian status Done otomatis hingga checklist subtugas 100% selesai.',
+      'Kalender tenggat waktu (/calendar) dengan tampilan bulanan & mingguan yang memisahkan tugas terjadwal dan belum terjadwal.',
+      'Ruang diskusi internal divisi (/discussions) dengan polling berkala, quote reply, @mention autocomplete, dan indikator pesan belum terbaca.',
+      'Manajemen anggota & onboarding tautan undangan berbatas waktu (/members, /register-invite) serta konsol platform_admin.',
+    ],
+    metricsOrLearnings:
+      'Mengimplementasikan arsitektur monorepo FE/BE terstruktur, kontrak tipe TypeScript strict antara Hono + Zod validator dan Next.js App Router, serta kolaborasi tim berbasis Git.',
+  },
+  'the-wild-oasis': {
+    projectId: 'the-wild-oasis',
+    tagline: 'Platform reservasi kabin berbasis Next.js App Router, Supabase, dan NextAuth v5.',
+    problem:
+      'Tamu membutuhkan pengalaman pemesanan kabin yang mulus tanpa konflik jadwal, dilengkapi otentikasi aman dan area khusus untuk mengelola maupun mengubah reservasi aktif.',
+    solution:
+      'Mengembangkan aplikasi fullstack dengan Next.js 16 App Router dan React 19 Server Components. Menggunakan Supabase sebagai backend database, NextAuth v5 untuk sesi otentikasi tamu, serta react-day-picker dan date-fns untuk kalkulasi tanggal menginap secara presisi.',
+    architecture: [
+      {
+        title: 'Next.js App Router & Server Actions',
+        reason:
+          'Memanfaatkan React Server Components untuk rendering data kabin secara cepat di sisi server serta Server Actions untuk mutasi reservasi yang aman tanpa endpoint API terpisah.',
+      },
+      {
+        title: 'NextAuth v5 & Supabase Integration',
+        reason:
+          'Mengamankan rute /account dengan middleware sesi NextAuth dan menyinkronkan profil tamu serta riwayat reservasi langsung ke database PostgreSQL di Supabase.',
+      },
+    ],
+    keyFeatures: [
+      'Katalog kabin interaktif dengan filter kapasitas tamu dan detail fasilitas.',
+      'Kalender pemesanan real-time yang otomatis menandai tanggal yang sudah terisi.',
+      'Area tamu terproteksi untuk melihat, mengedit, dan menghapus reservasi.',
+      'Otentikasi Google/OAuth berbasis NextAuth v5.',
+    ],
+    metricsOrLearnings:
+      'Memperdalam pemahaman arsitektur Next.js App Router, pemisahan Server vs Client Components, dan optimasi mutasi data menggunakan Server Actions.',
+  },
   'uang-kas-kampus': {
     projectId: 'uang-kas-kampus',
     tagline: 'Sistem manajemen kas kelas kampus fullstack dengan pelacakan multi-semester & audit mutasi real-time.',

@@ -2,6 +2,57 @@ import type { Project } from "../types/portfolio";
 
 export const projectsData: Project[] = [
   {
+    id: "kanban-management",
+    title: "KanBanManagement",
+    category: "app",
+    role: "Fullstack",
+    collab: "Collab with Nikita & Bayu",
+    collaborator: {
+      name: "Nikita & Bayu",
+      role: "Team Collaborators",
+      url: "https://github.com/moqi201/KanBanManagement",
+      platform: "github",
+    },
+    description:
+      "Sistem manajemen tugas Kanban multi-divisi dengan isolasi data ketat di level API & database, dilengkapi drag-and-drop 3 kolom, penguncian checklist otomatis, kalender tenggat, ruang diskusi internal, serta RBAC 3 peran.",
+    skills: [
+      "Next.js 15",
+      "React 19",
+      "TypeScript",
+      "Zustand",
+      "Hono",
+      "Drizzle ORM",
+      "MySQL",
+      "Zod",
+    ],
+    url: "https://kanban-management-sage.vercel.app/dashboard",
+    githubUrl: "https://github.com/moqi201/KanBanManagement",
+    img: "/images/projects/kanban-management.png",
+    alt: "KanBanManagement Divisional Task Board Dashboard",
+    featured: true,
+  },
+  {
+    id: "the-wild-oasis",
+    title: "The Wild Oasis",
+    category: "app",
+    role: "Fullstack",
+    description:
+      "Aplikasi reservasi kabin mewah berbasis Next.js App Router dengan otentikasi NextAuth v5, integrasi database Supabase real-time, kalender ketersediaan interaktif, serta manajemen profil dan daftar reservasi tamu.",
+    skills: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Supabase",
+      "NextAuth v5",
+    ],
+    url: "https://the-wild-oasis-demo-amber.vercel.app/account/reservations",
+    githubUrl: "https://github.com/RayhanDev9/the-wild-oasis",
+    img: "/images/projects/the-wild-oasis.jpg",
+    alt: "The Wild Oasis Cabin Reservation Dashboard",
+    featured: true,
+  },
+  {
     id: "uang-kas-kampus",
     title: "Uang Kas Kampus (KasKita)",
     category: "app",
